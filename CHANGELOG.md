@@ -4,6 +4,15 @@ All notable changes to VazheGo are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 follows [Semantic Versioning](https://semver.org/).
 
+## [1.3.3] — 2026-12-14
+
+### Changed (CI)
+- Linux desktop targets: AppImage + deb + snap (rpm dropped — `rpmbuild`
+  fails on ubuntu runners with an opaque exit-1 and no captured stderr;
+  AppImage runs on rpm-based distros too).
+
+[1.3.3]: https://github.com/VazheGo/vazhego.github.io/releases/tag/v1.3.3
+
 ## [1.3.2] — 2026-12-14
 
 ### Fixed (CI)
