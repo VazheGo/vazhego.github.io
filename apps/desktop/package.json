@@ -96,12 +96,6 @@
           ]
         },
         {
-          "target": "rpm",
-          "arch": [
-            "x64"
-          ]
-        },
-        {
           "target": "snap",
           "arch": [
             "x64"
