@@ -1,0 +1,22 @@
+{
+  "name": "vazhego-app",
+  "version": "1.1.0",
+  "description": "واژه‌گو — VazheGo Persian teleprompter app wrapper (Capacitor)",
+  "private": true,
+  "scripts": {
+    "app:android": "npx cap add android && npx cap sync android",
+    "app:ios": "npx cap add ios && npx cap sync ios",
+    "build:android": "npx cap sync android && cd android && ./gradlew assembleRelease",
+    "open:android": "npx cap open android",
+    "open:ios": "npx cap open ios"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/ios": "^6.2.0",
+    "@capacitor/splash-screen": "^6.2.0",
+    "@capacitor/status-bar": "^6.2.0",
+    "@capacitor/keyboard": "^6.2.0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "appId": "io.github.vazhego.app",
+  "appName": "واژه‌گو VazheGo",
+  "webDir": "../_site",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://vazhego.github.io",
+    "cleartext": false,
+    "androidScheme": "https",
+    "iosScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "ios": {
+    "contentInset": "always",
+    "limitsNavigationsToAppDomains": true,
+    "scheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 400,
+      "backgroundColor": "#0E1F33",
+      "androidSplashResourceName": "splash",
+      "iosSplashResourceName": "Splash",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0E1F33"
+    },
+    "Keyboard": {
+      "resize": "native"
+    }
+  }
+}
