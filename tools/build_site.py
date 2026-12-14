@@ -536,8 +536,21 @@ def jsonld(l, slug):
 
 # ---------------------------------------------------------------- build
 def build():
+    if os.environ.get('CLEAN'):
+        import shutil
+        shutil.rmtree(OUT, ignore_errors=True)
     os.makedirs(OUT, exist_ok=True)
     pages_written = []
+
+    # static assets (css/js/fonts/icons) are copied from source into the output
+    import shutil
+    for folder in ('css', 'js', 'fonts', 'icons'):
+        src_dir = os.path.join(ROOT, 'assets', folder)
+        dst_dir = os.path.join(OUT, 'assets', folder)
+        if os.path.isdir(src_dir):
+            if os.path.isdir(dst_dir):
+                shutil.rmtree(dst_dir)
+            shutil.copytree(src_dir, dst_dir)
 
     def write(path, content):
         full = os.path.join(OUT, path.lstrip('/'))
