@@ -14,7 +14,7 @@
 [![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?style=flat-square)](https://vazhego.github.io)
 [![Offline](https://img.shields.io/badge/offline-100%25-22c55e?style=flat-square)](https://vazhego.github.io)
 
-[سایت زنده 🌐](https://vazhego.github.io) · [تله‌پرامپتر 🎬](https://vazhego.github.io/online-teleprompter) · [امکانات ✨](https://vazhego.github.io/features) · [پرسش‌ها ❓](https://vazhego.github.io/faq) · [English](https://vazhego.github.io/en)
+[سایت زنده 🌐](https://vazhego.github.io) · [تله‌پرامپتر 🎬](https://vazhego.github.io/online-teleprompter) · [کاربرد 🎯](https://vazhego.github.io/use-cases) · [امکانات ✨](https://vazhego.github.io/features) · [پرسش‌ها ❓](https://vazhego.github.io/faq) · [دریافت ⬇️](https://vazhego.github.io/downloads) · [English](https://vazhego.github.io/en)
 
 **فارسی/RTL 💚 · آفلاین کامل ⚡ · بدون حساب 🔒 · متن‌باز 🧩**
 
@@ -65,10 +65,17 @@ python3 -m http.server 8000 -d _site # پیش‌نمایش: http://localhost:800
 │   ├── js/site.js       # تم، منو، زبان
 │   ├── js/sw.js         # Service Worker (precache + آفلاین)
 │   └── icons/           # لوگو و آیکون‌های PWA/OG (تولید tools/gen_brand.py)
-├── apps/                # بسته‌بندی اپ موبایل (Capacitor 6) + مواد فروشگاه
+├── apps/
+│   ├── desktop/         # اپ دسکتاپ Electron — Win/Mac/Linux + electron-builder
+│   │   ├── main.js      # پنجره + منوی فارسی + بارگذاری محتوای آفلاین
+│   │   └── package.json # nsis/portable · dmg x64+arm64 · AppImage/deb/rpm/snap
 │   ├── store-listing/   # متن‌های لیستینگ: Google Play / Cafe Bazaar / App Store
 │   ├── store-assets/    # اسکرین‌شات‌ها + feature graphic
 │   └── SUBMISSION-GUIDE.md
+├── .github/workflows/   # بیلدهای استاندارد GitHub
+│   ├── desktop-release.yml  # ۳ سیستم‌عامل: exe/dmg/AppImage → Release
+│   ├── mobile-android.yml   # بیلد APK اندروید (Capacitor)
+│   └── site-deploy.yml      # دیپلوی سایت به Pages
 ├── tools/
 │   ├── build_site.py    # تولیدکنندهٔ سایت استاتیک دوزبانه + سئو
 │   ├── gen_brand.py     # تولید لوگو/آیکون‌ها/og-image
@@ -82,7 +89,7 @@ python3 -m http.server 8000 -d _site # پیش‌نمایش: http://localhost:800
 └── README.md            # همین فایل
 ```
 
-## 🧪 تست‌ها (۹۱ چک خودکار — همهٔ سبز)
+## 🧪 تست‌ها (۱۰۰+ چک خودکار — همهٔ سبز)
 
 | مجموعه | چک‌ها | پوشش |
 |---|---|---|
@@ -106,6 +113,7 @@ python3 tools/test_site.py && python3 tools/test_v12.py && python3 tools/test_pw
 - [x] PWA نصب‌شدنی + آفلاین کامل
 - [x] ریسپانسیو کامل موبایل/تبلت
 - [x] بسته‌بندی اپ اندروید/iOS + مواد سه فروشگاه
+- [x] اپ دسکتاپ Electron (Win/Mac/Linux) + workflowهای بیلد استاندارد GitHub
 - [ ] حساب اختیاری + همگام‌سازی
 - [ ] کنترل از راه دور با دستگاه دوم (QR)
 - [ ] دنبال‌کردن گفتار فارسی (Voice-Following)

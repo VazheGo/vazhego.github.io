@@ -4,6 +4,34 @@ All notable changes to VazheGo are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 follows [Semantic Versioning](https://semver.org/).
 
+## [1.3.0] — 2026-12-14
+
+### Fixed
+- Home page: literal `{IC[...]}` placeholders visible in hero infographic and
+  trust sections (pipeline/trust templates were not f-strings) — all icons now
+  render as real SVGs.
+
+### Added
+- Features page redesigned: 8 feature cards each with a live animated graphic
+  (scrolling text demo, RTL glyph tokens, keycap pulses, blinking REC camera,
+  wifi-off, closing padlock, mirroring lines, countdown number).
+- FAQ redesigned: 23 questions in 4 categories (general, script & delivery,
+  technical, privacy) with instant search and category filter chips.
+- New header menu item «کاربرد» (Use Cases) with a dedicated page: 6 use-case
+  cards with animated infographics (clapper+EQ for video, writing board for
+  teaching, tie+chart for business, mic+wave for podcast, ticker+LIVE for news,
+  globe+bolt for offline-anywhere), full workflow strip and audience grid.
+- New «دریافت» (Download) page: web app, Windows/macOS/Linux desktop packages,
+  Android APK, PWA install guide and releases link.
+- Desktop app (apps/desktop): Electron + electron-builder packaging for
+  Windows (NSIS + Portable), macOS (DMG x64/arm64) and Linux (AppImage, deb,
+  rpm, snap) with fully bundled offline site content.
+- GitHub Actions workflows: desktop-release.yml (3-OS matrix build, artifacts
+  + release upload on tags), mobile-android.yml (Capacitor APK build), and
+  site-deploy.yml (Pages deploy from main).
+
+[1.3.0]: https://github.com/VazheGo/vazhego.github.io/releases/tag/v1.3.0
+
 ## [1.2.0] — 2026-12-14
 
 ### Added
