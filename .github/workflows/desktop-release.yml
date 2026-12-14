@@ -42,6 +42,11 @@ jobs:
         run: npm install
         working-directory: apps/desktop
 
+      - name: Install rpm tooling (Linux)
+        if: matrix.os == 'ubuntu-latest'
+        run: sudo apt-get update && sudo apt-get install -y rpm
+        shell: bash
+
       - name: Build & package (Linux)
         if: matrix.os == 'ubuntu-latest'
         run: npx electron-builder --linux --publish never
