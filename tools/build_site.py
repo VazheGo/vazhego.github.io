@@ -184,7 +184,8 @@ def footer(l):
 
 def script_tags():
     return ('<script src="/assets/js/site.js" defer></script>\n'
-            '<script src="/assets/js/prompter.js" defer></script>')
+            '<script src="/assets/js/prompter.js" defer></script>\n'
+            '<script src="/assets/js/pwa.js" defer></script>')
 
 def make_page(l, slug, main_html, extra_head='', body_class=''):
     d = lang_dir(l)
@@ -626,12 +627,19 @@ VazheGo is a browser-based teleprompter tuned for Persian: correct RTL rendering
     write('/manifest.webmanifest', json.dumps({
         'name': 'واژه‌گو | VazheGo', 'short_name': 'واژه‌گو',
         'description': 'تله‌پرامپتر فارسی رایگان — Free Persian teleprompter',
-        'start_url': '/', 'display': 'standalone',
+        'start_url': '/', 'scope': '/',
+        'display': 'standalone', 'display_override': ['standalone', 'minimal-ui'],
         'dir': 'rtl', 'lang': 'fa',
         'background_color': '#F6F8FA', 'theme_color': '#0E1F33',
         'icons': [
-            {'src': '/assets/icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
-            {'src': '/assets/icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png'},
+            {'src': '/assets/icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any'},
+            {'src': '/assets/icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any'},
+            {'src': '/assets/icons/maskable-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'maskable'},
+            {'src': '/assets/icons/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'},
+        ],
+        'shortcuts': [
+            {'name': 'تله‌پرامپتر', 'short_name': 'Prompter', 'url': '/online-teleprompter'},
+            {'name': 'Teleprompter (EN)', 'url': '/en/online-teleprompter'},
         ],
     }, ensure_ascii=False, indent=1))
 
