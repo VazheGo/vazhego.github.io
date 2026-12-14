@@ -16,7 +16,7 @@ set -euo pipefail
 ORG="${ORG:-VazheGo}"
 REPO="${REPO:-vazhego.github.io}"          # repo name = <org>.github.io → Pages URL: https://vazhego.github.io
 BRANCH="${BRANCH:-main}"
-VERSION="${VERSION:-1.0.0}"
+VERSION="${VERSION:-1.1.0}"
 API="https://api.github.com"
 GIT_REMOTE_URL="https://x-access-token:${GH_TOKEN}@github.com/${ORG}/${REPO}.git"
 PAGES_URL="https://${ORG}.github.io"       # org.github.io → vazhego.github.io
@@ -75,16 +75,29 @@ fi
 git push -u origin "${BRANCH}" --force-with-lease || git push -u origin "${BRANCH}"
 echo "    pushed to ${BRANCH}"
 
-echo "==> 5/6 Enabling GitHub Pages (branch: ${BRANCH}, dir: root)..."
+echo "==> 5/6 Enabling GitHub Pages (via Actions — modern method)..."
 api -X POST "${API}/repos/${ORG}/${REPO}/pages" \
-  -d "{\"source\":{\"branch\":\"${BRANCH}\",\"path\":\"/\"}}" >/dev/null 2>&1 || true
-status=$(api "${API}/repos/${ORG}/${REPO}/pages" | json_get "['status']")
-echo "    Pages status: ${status:-building}"
+  -d "{\"build_type\":\"workflow\"}" >/dev/null 2>&1 || true
+pages_info=$(api "${API}/repos/${ORG}/${REPO}/pages")
+status=$(echo "${pages_info}" | json_get "['status']")
+build_type=$(echo "${pages_info}" | json_get "['build_type']")
+echo "    Pages status: ${status:-building} (build_type: ${build_type:-workflow})"
+echo "    -> the .github/workflows/deploy.yml will build _site and publish on push"
 
 echo "==> 6/6 Creating release v${VERSION}..."
 git tag -a "v${VERSION}" -m "VazheGo v${VERSION} — first public release"
 git push origin "v${VERSION}" 2>/dev/null || true
-notes=$(cat CHANGELOG.md 2>/dev/null | sed -n "/## \[v\?${VERSION}\]/,\$p" | head -c 125000 || true)
+notes=$(python3 - << 'PYNOTES'
+import re
+try:
+    txt = open('CHANGELOG.md', encoding='utf-8').read()
+    # section for this version up to the next version heading (or EOF)
+    m = re.search(r'## \[?' + VERSION.replace('.', '\\.') + r'\]?[^\n]*\n(.*?)(?=\n## \[|\Z)', txt, re.S)
+    print(m.group(1).strip() if m else '')
+except Exception:
+    pass
+PYNOTES
+)
 [ -z "${notes}" ] && notes="VazheGo v${VERSION} — bilingual Persian teleprompter, dark mode, SEO/GEO, offline-capable. See CHANGELOG.md."
 body=$(python3 -c "import json,sys; print(json.dumps(sys.argv[1]))" "${notes}")
 rel_url=$(api -X POST "${API}/repos/${ORG}/${REPO}/releases" \
