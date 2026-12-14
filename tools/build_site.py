@@ -542,6 +542,9 @@ def build():
     os.makedirs(OUT, exist_ok=True)
     pages_written = []
 
+    # disable Jekyll on GitHub Pages (prevents Liquid reprocessing; standard practice)
+    write('.nojekyll', '')
+
     # static assets (css/js/fonts/icons) are copied from source into the output
     import shutil
     for folder in ('css', 'js', 'fonts', 'icons'):
