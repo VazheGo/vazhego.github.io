@@ -75,14 +75,20 @@ fi
 git push -u origin "${BRANCH}" --force-with-lease || git push -u origin "${BRANCH}"
 echo "    pushed to ${BRANCH}"
 
-echo "==> 5/6 Enabling GitHub Pages (via Actions — modern method)..."
+echo "==> 5/6 Creating gh-pages branch & enabling GitHub Pages..."
+# publishable branch: only _site content
+TMP_W=$(mktemp -d)
+cp -r _site/. "${TMP_W}/"
+(cd "${TMP_W}" && git init -q -b gh-pages \
+  && git config user.name "VazheGo CI" && git config user.email "ci@vazhego.github.io" \
+  && git add -A && git commit -qm "deploy: VazheGo site v${VERSION} (built from main)" \
+  && git push -qf "${GIT_REMOTE_URL}" gh-pages)
+rm -rf "${TMP_W}"
 api -X POST "${API}/repos/${ORG}/${REPO}/pages" \
-  -d "{\"build_type\":\"workflow\"}" >/dev/null 2>&1 || true
+  -d "{\"source\":{\"branch\":\"gh-pages\",\"path\":\"/\"}}" >/dev/null 2>&1 || true
 pages_info=$(api "${API}/repos/${ORG}/${REPO}/pages")
 status=$(echo "${pages_info}" | json_get "['status']")
-build_type=$(echo "${pages_info}" | json_get "['build_type']")
-echo "    Pages status: ${status:-building} (build_type: ${build_type:-workflow})"
-echo "    -> the .github/workflows/deploy.yml will build _site and publish on push"
+echo "    Pages status: ${status:-building} (branch: gh-pages)"
 
 echo "==> 6/6 Creating release v${VERSION}..."
 git tag -a "v${VERSION}" -m "VazheGo v${VERSION} — first public release"
