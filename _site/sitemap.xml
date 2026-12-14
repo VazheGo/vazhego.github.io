@@ -61,6 +61,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://vazhego.github.io/downloads</loc>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://vazhego.github.io/downloads"/>    <xhtml:link rel="alternate" hreflang="en" href="https://vazhego.github.io/en/downloads"/>    <xhtml:link rel="alternate" hreflang="x-default" href="https://vazhego.github.io/downloads"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vazhego.github.io/en/downloads</loc>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://vazhego.github.io/downloads"/>    <xhtml:link rel="alternate" hreflang="en" href="https://vazhego.github.io/en/downloads"/>    <xhtml:link rel="alternate" hreflang="x-default" href="https://vazhego.github.io/downloads"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vazhego.github.io/use-cases</loc>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://vazhego.github.io/use-cases"/>    <xhtml:link rel="alternate" hreflang="en" href="https://vazhego.github.io/en/use-cases"/>    <xhtml:link rel="alternate" hreflang="x-default" href="https://vazhego.github.io/use-cases"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vazhego.github.io/en/use-cases</loc>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://vazhego.github.io/use-cases"/>    <xhtml:link rel="alternate" hreflang="en" href="https://vazhego.github.io/en/use-cases"/>    <xhtml:link rel="alternate" hreflang="x-default" href="https://vazhego.github.io/use-cases"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://vazhego.github.io/privacy</loc>
     <xhtml:link rel="alternate" hreflang="fa-IR" href="https://vazhego.github.io/privacy"/>    <xhtml:link rel="alternate" hreflang="en" href="https://vazhego.github.io/en/privacy"/>    <xhtml:link rel="alternate" hreflang="x-default" href="https://vazhego.github.io/privacy"/>
     <changefreq>weekly</changefreq>
