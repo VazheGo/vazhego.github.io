@@ -132,8 +132,9 @@ async def main():
                 r = await pgm.request.get(BASE + path)
                 check(f'serves {path}', r.ok, r.status)
             sm = (await (await pgm.request.get(BASE + '/sitemap.xml')).text())
-            check('sitemap has 14 urls', sm.count('<loc>') == 14, sm.count('<loc>'))
-            check('sitemap hreflang links', sm.count('hreflang="fa-IR"') == 14 and sm.count('hreflang="en"') == 14 and sm.count('hreflang="x-default"') == 14)
+            n_urls = sm.count('<loc>')
+            check('sitemap has 18 urls (7 pages x fa/en + 4)', n_urls == 18, n_urls)
+            check('sitemap hreflang links', sm.count('hreflang="fa-IR"') == n_urls and sm.count('hreflang="en"') == n_urls and sm.count('hreflang="x-default"') == n_urls)
             rb = (await (await pgm.request.get(BASE + '/robots.txt')).text())
             check('robots sitemap line', 'Sitemap: https://vazhego.github.io/sitemap.xml' in rb)
 
