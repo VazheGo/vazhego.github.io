@@ -4,6 +4,30 @@ All notable changes to VazheGo are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 follows [Semantic Versioning](https://semver.org/).
 
+## [1.3.2] — 2026-12-14
+
+### Fixed (CI)
+- Capacitor dependencies pinned to versions that actually exist on the npm
+  registry: `status-bar ^6.0.3`, `keyboard/splash-screen ^6.0.4`,
+  `android/ios/cli/core ^6.2.4` (each verified before pinning).
+
+[1.3.2]: https://github.com/VazheGo/vazhego.github.io/releases/tag/v1.3.2
+
+## [1.3.1] — 2026-12-14
+
+### Fixed (CI)
+- Windows build: NSIS license file — `LICENSE` copied into `apps/desktop`
+  (electron-builder resolves it from the app directory).
+- Linux build: `rpmbuild` installed on the Ubuntu runner via apt.
+- Mobile build: Capacitor plugin pins corrected — `@capacitor/keyboard`,
+  `status-bar`, `splash-screen` `^6.0.4` (the `^6.2.0` versions never
+  existed on npm and failed with ETARGET).
+- Workflow scope granted on the release token; the three standard
+  workflows now live in `.github/workflows/` and builds are fully
+  automated (tag → exe/dmg/AppImage/deb/rpm + APK → GitHub Release).
+
+[1.3.1]: https://github.com/VazheGo/vazhego.github.io/releases/tag/v1.3.1
+
 ## [1.3.0] — 2026-12-14
 
 ### Fixed
