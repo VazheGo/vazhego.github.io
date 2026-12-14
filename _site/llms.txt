@@ -1,6 +1,6 @@
 # VazheGo (واژه‌گو)
 
-> Free, open-source Persian teleprompter for on-camera script delivery, video recording and spoken content. Local-first, offline-capable, privacy-respecting. Bilingual: Persian (fa-IR, RTL) and English.
+> The first free and offline Persian teleprompter — from script to flawless delivery. Open source (MIT), local-first, privacy-respecting. Bilingual: Persian (fa-IR, RTL) and English. Slogan: «از متن، تا اجرای بی‌نقص» / "From script to flawless delivery". Built by Amir Motefaker (https://amirmotefaker.ir) for Iran and Persian speakers worldwide.
 
 VazheGo is a browser-based teleprompter tuned for Persian: correct RTL rendering with preserved half-spaces (U+200C) and Persian digits, smooth requestAnimationFrame scrolling with 10 speed levels, timed-duration mode, manual drag, paragraph jumps, beam-splitter mirroring, countdown, fullscreen, and keyboard shortcuts (Space, arrows, PageUp/Down, F, M, Esc). Scripts are stored only in the browser's localStorage; nothing is sent to any server. The project is open source (MIT) under the VazheGo GitHub organization, hosted on GitHub Pages; the vazhego.ir domain will point to the same site later.
 
@@ -19,7 +19,7 @@ VazheGo is a browser-based teleprompter tuned for Persian: correct RTL rendering
 
 ## Key facts
 - Name: VazheGo / واژه‌گو
-- Version: 1.0.0 (first public release)
+- Version: 1.2.0
 - License: MIT (code), OFL (Vazirmatn font)
 - Stack: static HTML/CSS/JS, no backend, no tracking
 - Organization: https://github.com/VazheGo
