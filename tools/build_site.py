@@ -777,11 +777,11 @@ def downloads_html(l):
         web_cta = 'اجرای وب‌اپ'
         desk_h = 'اپ دسکتاپ — ویندوز، مک، لینوکس'
         desk_p = ('بسته‌های رسمی: نصب NSIS و Portable برای ویندوز؛ DMG برای مک (Intel و Apple Silicon)؛ '
-                  'AppImage / deb / rpm / snap برای لینوکس. به‌صورت خودکار با هر انتشار نسخه ساخته می‌شوند.')
+                  'AppImage / deb / snap برای لینوکس. به‌صورت خودکار با هر انتشار نسخه ساخته می‌شوند.')
         plat = [
             ('win', 'ویندوز', 'exe · x64', 'نصب NSIS + Portable', 'apps/desktop/README.md', 'دسکتاپ · ویندوز'),
             ('mac', 'مک', 'dmg · x64/arm64', 'Intel و Apple Silicon', 'apps/desktop/README.md', 'دسکتاپ · مک'),
-            ('linux', 'لینوکس', 'AppImage · deb · rpm', 'توزیع‌های اصلی', 'apps/desktop/README.md', 'دسکتاپ · لینوکس'),
+            ('linux', 'لینوکس', 'AppImage · deb · snap', 'توزیع‌های اصلی', 'apps/desktop/README.md', 'دسکتاپ · لینوکس'),
         ]
         mob_h = 'اپ موبایل — اندروید'
         mob_p = ('APK رسمی واژه‌گو برای اندرویم؛ در Cafe Bazaar هم منتشر می‌شود. نسخهٔ iOS در مسیر انتشار. '
@@ -800,11 +800,11 @@ def downloads_html(l):
         web_cta = 'Open web app'
         desk_h = 'Desktop app — Windows, macOS, Linux'
         desk_p = ('Official packages: NSIS installer and Portable for Windows; DMG for macOS (Intel and Apple Silicon); '
-                  'AppImage / deb / rpm / snap for Linux. Built automatically with every release.')
+                  'AppImage / deb / snap for Linux. Built automatically with every release.')
         plat = [
             ('win', 'Windows', 'exe · x64', 'NSIS installer + Portable', 'apps/desktop/README.md', 'Desktop · Windows'),
             ('mac', 'macOS', 'dmg · x64/arm64', 'Intel and Apple Silicon', 'apps/desktop/README.md', 'Desktop · macOS'),
-            ('linux', 'Linux', 'AppImage · deb · rpm', 'major distros', 'apps/desktop/README.md', 'Desktop · Linux'),
+            ('linux', 'Linux', 'AppImage · deb · snap', 'major distros', 'apps/desktop/README.md', 'Desktop · Linux'),
         ]
         mob_h = 'Mobile app — Android'
         mob_p = ('The official VazheGo APK for Android; also published on Cafe Bazaar. iOS release is on the way. '
