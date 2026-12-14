@@ -1,128 +1,128 @@
-<div dir="rtl" align="center">
+<div align="center">
+
+<img src="assets/icons/icon-192.png" width="96" height="96" alt="VazheGo logo"/>
 
 # واژه‌گو | VazheGo
 
-**تله‌پرامپتر فارسی رایگان و متن‌باز برای اجرای متن جلوی دوربین**
+**اولین تله‌پرامپتر فارسیِ رایگان و آفلاین**
+*از متن، تا اجرای بی‌نقص — From script to flawless delivery*
 
-[![VazheGo](assets/icons/icon-192.png)](https://vazhego.github.io)
+[![Website](https://img.shields.io/badge/website-vazhego.github.io-2DD4BF?style=flat-square)](https://vazhego.github.io)
+[![Release](https://img.shields.io/badge/release-v1.2.0-blue?style=flat-square)](https://github.com/VazheGo/vazhego.github.io/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4?style=flat-square)](https://github.com/VazheGo/vazhego.github.io/pulls)
+[![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?style=flat-square)](https://vazhego.github.io)
+[![Offline](https://img.shields.io/badge/offline-100%25-22c55e?style=flat-square)](https://vazhego.github.io)
 
-جلوی دوربین، روان و حرفه‌ای صحبت کن.
+[سایت زنده 🌐](https://vazhego.github.io) · [تله‌پرامپتر 🎬](https://vazhego.github.io/online-teleprompter) · [امکانات ✨](https://vazhego.github.io/features) · [پرسش‌ها ❓](https://vazhego.github.io/faq) · [English](https://vazhego.github.io/en)
 
-[🇮🇷 فارسی](https://vazhego.github.io/) | [🇬🇧 English](https://vazhego.github.io/en)
-
-[![Release](https://img.shields.io/badge/release-v1.0.0-14B8A6.svg)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/license-MIT-0E1F33.svg)](LICENSE) [![Pages](https://img.shields.io/badge/ GitHub-Pages-181717.svg?logo=github)](https://vazhego.github.io)
+**فارسی/RTL 💚 · آفلاین کامل ⚡ · بدون حساب 🔒 · متن‌باز 🧩**
 
 </div>
 
 ---
 
-<div dir="rtl">
-
 ## واژه‌گو چیست؟
 
-واژه‌گو یک **تله‌پرامپتر (تلپرومپتر) آنلاین فارسی** است: متن را وارد می‌کنید، سرعت و ظاهر را تنظیم می‌کنید و جلوی دوربین با اسکرول روان اجرا می‌کنید. همه‌چیز **روی دستگاه خودتان** اجرا می‌شود — بدون حساب کاربری، بدون سرور و بدون ارسال هیچ داده‌ای.
+واژه‌گو (**اولین تله‌پرامپتر فارسیِ رایگان و آفلاین**) یک وب‌اپ متن‌باز است که متن شما را جلوی دوربین اجرا می‌کند: متن را می‌نویسید، نمایش را تنظیم می‌کنید و با اسکرول روان، بی‌نقص اجرا می‌کنید — بدون حافظه‌خوانی، بدون قطع‌وصلِ متن.
 
-مشابه ابزارهایی مثل teleprompter.com، اما با تمرکز کامل روی فارسی: راست‌به‌چپِ درست، نیم‌فاصلهٔ حفظ‌شده، اعداد فارسی و متن ترکیبی.
+ساخته‌شده با ❤️ برای ایران و فارسی‌زبان‌های جهان — جایی که بقیهٔ ابزارها RTL را ناقص رندر می‌کنند یا متن شما را به ابر می‌برند، واژه‌گو فارسی‌اول، آفلاین‌پسند و حرمت‌گذار به حریم خصوصی است.
 
-## امکانات نسخهٔ ۱٫۰
+## ✨ امکانات کلیدی
 
-- 🌀 **اسکرول روان** با `requestAnimationFrame` + `transform` — ۱۰ سطح سرعت با تغییر حین اجرا
-- ⏱️ حالت **زمان‌بندی کل اجرا** (سرعت برای رسیدن به دقیقهٔ هدف) + درگ دستی و پرش پاراگراف
-- 🪞 **آینهٔ افقی** برای شیشهٔ تله‌پرامپتر سخت‌افزاری (کلید M)
-- 🌐 **دوزبانه**: فارسی (RTL، پیش‌فرض) و انگلیسی (LTR) با سوییچ زبان در هدر
-- 🌙 **دارک مود** کامل با ذخیرهٔ انتخاب و پیش‌فرض از سیستم‌عامل
-- 🔤 فونت **Vazirmatn** تعبیه‌شده (WOFF2) — نمایش فارسی مستقل از فونت سیستم
-- 🎨 تنظیم فونت/سرعت/فاصلهٔ خطوط/رنگ/حاشیه، نشانگر خط و شمارش معکوس
-- 🔐 **Local-first**: متن فقط در localStorage مرورگر خودتان
-- 📴 کارکرد کامل **آفلاین** بعد از اولین باز شدن
+| | |
+|---|---|
+| 🌊 **اسکرول روان** | موتور rAF + transform؛ ۱۰ سطح سرعت با تغییر حین اجرا، حالت زمان‌بندی‌شده و درگ دستی |
+| 🇮🇷 **فارسیِ درست** | RTL کامل، حفظ نیم‌فاصله (U+200C)، اعداد فارسی، نرمال‌سازی ي/ك و Bidi درستِ متن ترکیبی |
+| ⚡ **آفلاین واقعی** | PWA کامل با Service Worker — بعد از اولین بازدید، بدون اینترنت کار می‌کند |
+| 🎭 **کنترل کامل** | مکث با لمس، پرش پاراگراف، آینه برای شیشهٔ تله‌پرامپتر، تمام‌صفحه و میان‌برهای کیبورد |
+| 🔒 **حریم خصوصی** | بدون حساب، بدون آنالیتیکس، بدون سرور — متن فقط در مرورگر خودتان می‌ماند |
+| 🌗 **دارک مود** | روشن/تاریک با تشخیص خودکار تم سیستم‌عامل |
+| 🌍 **دوزبانه** | رابط کامل فارسی و انگلیسی با hreflang و URLهای جدا |
 
-## سئو و GEO
+## 🚀 شروع سریع
 
-- `sitemap.xml` (۱۴ URL با hreflang برای fa-IR/en/x-default)، `robots.txt`، `manifest.webmanifest`
-- **JSON-LD**: Organization، WebSite، SoftwareApplication و FAQPage
-- `hreflang` + `canonical` روی تمام صفحات؛ OG/Twitter کامل با og-image اختصاصی
-- **`llms.txt`** و متادیتای غنی برای موتورهای پاسخ/AI (GEO)
-- `theme-color` برای لایت/دارک، فونت `font-display: swap`، بدون هیچ JS سنگین
+**استفاده (بدون نصب):** مستقیم به [vazhego.github.io/online-teleprompter](https://vazhego.github.io/online-teleprompter) بروید — همین حالا کار می‌کند.
 
-## ساختار پروژه
+**اجرای پروژه به‌صورت محلی:**
+
+```bash
+git clone https://github.com/VazheGo/vazhego.github.io.git
+cd vazhego.github.io
+python3 tools/build_site.py          # بیلد کامل به _site/
+python3 -m http.server 8000 -d _site # پیش‌نمایش: http://localhost:8000
+```
+
+**نصب به‌عنوان اپ:** واژه‌گو PWA است — روی اندروید/کروم «Add to Home Screen»، روی iOS سافری Share → Add to Home Screen.
+
+## 📁 ساختار پروژه
 
 ```
-├── _site/                 ← خروجی ساخته‌شده (همین پوشه روی GitHub Pages منتشر می‌شود)
+├── _site/               # خروجی بیلد (مستقیم روی GitHub Pages سرو می‌شود)
 ├── assets/
-│   ├── css/main.css       ← دیزاین سیستم (لایت + دارک، fa + en)
-│   ├── js/site.js         ← تم، منو، ابزارهای فارسی
-│   ├── js/prompter.js     ← موتور تله‌پرامپتر
-│   └── fonts/             ← Vazirmatn (OFL)
+│   ├── css/main.css     # استایل کامل (روشن/تاریک، ریسپانسیو)
+│   ├── js/prompter.js   # موتور اجرا: rAF، مکث، آینه، کیبورد
+│   ├── js/site.js       # تم، منو، زبان
+│   ├── js/sw.js         # Service Worker (precache + آفلاین)
+│   └── icons/           # لوگو و آیکون‌های PWA/OG (تولید tools/gen_brand.py)
+├── apps/                # بسته‌بندی اپ موبایل (Capacitor 6) + مواد فروشگاه
+│   ├── store-listing/   # متن‌های لیستینگ: Google Play / Cafe Bazaar / App Store
+│   ├── store-assets/    # اسکرین‌شات‌ها + feature graphic
+│   └── SUBMISSION-GUIDE.md
 ├── tools/
-│   ├── build_site.py      ← مولد کل سایت (۲۰ صفحه fa/en + سئو)
-│   ├── gen_icons.py       ← مولد آیکون‌ها و og-image
-│   └── test_site.py       ← ۵۲ آزمون Playwright
-├── deploy.sh              ← انتشار یک‌فرمانی (مخزن + پوش + Pages + Release)
-└── CHANGELOG.md / LICENSE / README.md
+│   ├── build_site.py    # تولیدکنندهٔ سایت استاتیک دوزبانه + سئو
+│   ├── gen_brand.py     # تولید لوگو/آیکون‌ها/og-image
+│   ├── test_site.py     # ۵۲ چک عملکردی
+│   ├── test_v12.py      # ۲۰ چک ویژگی‌های v1.2
+│   ├── test_pwa.py     # ۸ چک SW/آفلاین
+│   ├── test_responsive.py # ۱۲ صفحه × ۶ سایز
+│   └── test_live.py     # ۱۱ چک روی دامنهٔ زنده
+├── deploy.sh            # انتشار یک‌فرمانی (repo + Pages + Release)
+├── CHANGELOG.md         # تاریخچهٔ نسخه‌ها
+└── README.md            # همین فایل
 ```
 
-## اجرا محلی
+## 🧪 تست‌ها (۹۱ چک خودکار — همهٔ سبز)
+
+| مجموعه | چک‌ها | پوشش |
+|---|---|---|
+| `test_site.py` | 52 | رندر fa/en، دارک مود، موتور اسکرول، سئو/متادیتا |
+| `test_v12.py` | 20 | هیرو جدید، شعار، فوتر، اینفوگرافیک، JSON-LD |
+| `test_pwa.py` | 8 | Service Worker، آفلاین، manifest |
+| `test_responsive.py` | 12×6 | همهٔ صفحات در ۳۲۰→۱۲۸۰ پیکسل |
+| `test_live.py` | 11 | تأیید روی دامنهٔ پروڈاکشن |
 
 ```bash
-python3 tools/build_site.py                 # ساخت سایت در _site/
-cd _site && python3 -m http.server 8000     # پیش‌نمایش در localhost:8000
+python3 tools/test_site.py && python3 tools/test_v12.py && python3 tools/test_pwa.py && python3 tools/test_responsive.py
 ```
 
-تست‌ها (نیازمند `playwright`):
+## 🤝 مشارکت
 
-```bash
-python3 tools/test_site.py         # ۵۲ چک: رندر، دارک مود، موتور اسکرول، سئو
-python3 tools/test_responsive.py   # ۱۲ صفحه × ۶ سایز موبایل/تبلت/دسکتاپ
-python3 tools/test_pwa.py          # ۸ چک: SW، آفلاین، manifest
-```
+مشارکت‌ها با آغوش باز پذیرفته می‌شوند! از [Issues](https://github.com/VazheGo/vazhego.github.io/issues) برای گزارش باگ و پیشنهاد قابلیت، و Pull Request برای کد استفاده کنید. برای شروع، نقشهٔ راه را در [features](https://vazhego.github.io/features) ببینید.
 
-## انتشار روی GitHub Pages
+## 🗺 نقشهٔ راه
 
-سریع‌ترین راه: این مخزن را به سازمان `VazheGo` اضافه کنید، نامش را
-**`vazhego.github.io`** بگذارید و Settings → Pages → Source: `main / root` را فعال کنید.
-سایت روی <https://vazhego.github.io> بالا می‌آید.
-
-مسیر کامل (ساخت مخزن + پوش + فعال‌سازی Pages + تگ + Release با یک فرمان):
-
-```bash
-GH_TOKEN=<توکن-شخصی-با-اختیارات-repo> ./deploy.sh
-```
-
-## اپ موبایل (اندروید و iOS)
-
-کد بسته‌بندی اپ در پوشهٔ `apps/` آماده است: **Capacitor 6** که سایت زنده را در WebView بومی
-می‌پیچد (به‌روزرسانی بی‌درنگ بدون ریویو). مواد کامل انتشار در سه فروشگاه داخل مخزن است:
-
-- `apps/store-listing/` — متن‌های لیستینگ فارسی+انگلیسی: Google Play، **Cafe Bazaar** و App Store
-- `apps/store-assets/` — اسکرین‌شات‌های فروشگاه (Play phone/7"/10"، iOS 6.7") + Feature graphic
-- `apps/SUBMISSION-GUIDE.md` — راهنمای گام‌به‌گام سابمیشن هر سه فروشگاه (شامل نیازمندی‌های
-  هویتی کافه بازار و راهکار Guideline 4.2 اپل)
-
-از آنجا که سایت یک **PWA کامل** است (Service Worker + manifest + آیکون ماسک‌بل)، روی
-اندروید و iOS مستقیم «Add to Home Screen» هم نصب می‌شود و کاملاً آفلاین کار می‌کند.
-
-## نقشهٔ راه
-
-- [x] تله‌پرامپتر وب دوزبانه با دارک مود
-- [x] PWA نصب‌شدنی + کارکرد کامل آفلاین (Service Worker)
-- [x] ریسپانسیو کامل موبایل/تبلت (تست ۱۲ صفحه × ۶ سایز)
+- [x] تله‌پرامپتر وب دوزبانه + دارک مود
+- [x] PWA نصب‌شدنی + آفلاین کامل
+- [x] ریسپانسیو کامل موبایل/تبلت
 - [x] بسته‌بندی اپ اندروید/iOS + مواد سه فروشگاه
-- [ ] حساب اختیاری + همگام‌سازی متن‌ها
+- [ ] حساب اختیاری + همگام‌سازی
 - [ ] کنترل از راه دور با دستگاه دوم (QR)
-- [ ] ضبط ویدئو در نسخهٔ اپ
 - [ ] دنبال‌کردن گفتار فارسی (Voice-Following)
 - [ ] زیرنویس خودکار فارسی
 
-## مشارکت و مجوز
+## 📄 مجوز
 
-- کد: **MIT** — [LICENSE](LICENSE)
-- فونت Vazirmatn: **OFL 1.1** — پروژهٔ rastikerdar/vazirmatn
-- بازخورد و مشارکت: Issue یا Pull Request در همین مخزن
+- کد: [MIT](LICENSE)
+- فونت وزیرمتن: SIL OFL 1.1
+- لوگو و برند: © واژه‌گو — استفاده با ارجاع آزاد است
 
-<div dir="ltr">
+---
 
-**VazheGo** — the free, open-source Persian teleprompter. RTL-first, bilingual (fa/en), dark-mode, offline-capable, privacy-respecting: your script never leaves your browser.
+<div align="center">
 
-</div>
+**ساخته شده با ❤️ برای ایران توسط [امیر متفکر](https://amirmotefaker.ir)**
+
+«از متن، تا اجرای بی‌نقص»
 
 </div>

@@ -4,6 +4,33 @@ All notable changes to VazheGo are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 follows [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] — 2026-12-14
+
+### Added
+- New brand identity: simple unique logo (pen-nib flowing into speech
+  waves), regenerated in all sizes (favicon, 32/180/192/512, maskable,
+  bilingual og-images 1200x630).
+- Slogan: «از متن، تا اجرای بی‌نقص» / "From script to flawless delivery"
+  — shown in header, footer, README and og-images.
+- Positioning across the site: "the first free & offline Persian
+  teleprompter" now leads the hero (badge + h1), page titles, the first
+  FAQ entry and llms.txt.
+- Home redesign: first-pill badge, hero stats strip, animated 4-step
+  infographic pipeline (script → tune → perform → flawless) and a
+  four-card trust section.
+- Footer credit: "ساخته شده با ❤️ برای ایران توسط امیر متفکر" with
+  red heart/name linking to amirmotefaker.ir (fa + en).
+- SEO/GEO: og:image per locale with dimensions and alt, HowTo and
+  VideoObject JSON-LD on home, slogan + founder in llms.txt, enriched
+  title/description targeting the "first free offline Persian
+  teleprompter" query space.
+- Professional GitHub README (badges, quick start, structure, tests
+  table, roadmap, license, brand credit).
+- New v1.2 test suite (tools/test_v12.py): 20 checks covering hero,
+  slogan, footer credit color/link, infographic, schemas, llms.txt.
+
+[1.2.0]: https://github.com/VazheGo/vazhego.github.io/releases/tag/v1.2.0
+
 ## [1.1.0] — 2026-12-14
 
 ### Added
