@@ -68,7 +68,13 @@ python3 tools/build_site.py                 # ساخت سایت در _site/
 cd _site && python3 -m http.server 8000     # پیش‌نمایش در localhost:8000
 ```
 
-تست: `python3 tools/test_site.py` (نیازمند `playwright`)
+تست‌ها (نیازمند `playwright`):
+
+```bash
+python3 tools/test_site.py         # ۵۲ چک: رندر، دارک مود، موتور اسکرول، سئو
+python3 tools/test_responsive.py   # ۱۲ صفحه × ۶ سایز موبایل/تبلت/دسکتاپ
+python3 tools/test_pwa.py          # ۸ چک: SW، آفلاین، manifest
+```
 
 ## انتشار روی GitHub Pages
 
@@ -82,9 +88,25 @@ cd _site && python3 -m http.server 8000     # پیش‌نمایش در localhost
 GH_TOKEN=<توکن-شخصی-با-اختیارات-repo> ./deploy.sh
 ```
 
+## اپ موبایل (اندروید و iOS)
+
+کد بسته‌بندی اپ در پوشهٔ `apps/` آماده است: **Capacitor 6** که سایت زنده را در WebView بومی
+می‌پیچد (به‌روزرسانی بی‌درنگ بدون ریویو). مواد کامل انتشار در سه فروشگاه داخل مخزن است:
+
+- `apps/store-listing/` — متن‌های لیستینگ فارسی+انگلیسی: Google Play، **Cafe Bazaar** و App Store
+- `apps/store-assets/` — اسکرین‌شات‌های فروشگاه (Play phone/7"/10"، iOS 6.7") + Feature graphic
+- `apps/SUBMISSION-GUIDE.md` — راهنمای گام‌به‌گام سابمیشن هر سه فروشگاه (شامل نیازمندی‌های
+  هویتی کافه بازار و راهکار Guideline 4.2 اپل)
+
+از آنجا که سایت یک **PWA کامل** است (Service Worker + manifest + آیکون ماسک‌بل)، روی
+اندروید و iOS مستقیم «Add to Home Screen» هم نصب می‌شود و کاملاً آفلاین کار می‌کند.
+
 ## نقشهٔ راه
 
 - [x] تله‌پرامپتر وب دوزبانه با دارک مود
+- [x] PWA نصب‌شدنی + کارکرد کامل آفلاین (Service Worker)
+- [x] ریسپانسیو کامل موبایل/تبلت (تست ۱۲ صفحه × ۶ سایز)
+- [x] بسته‌بندی اپ اندروید/iOS + مواد سه فروشگاه
 - [ ] حساب اختیاری + همگام‌سازی متن‌ها
 - [ ] کنترل از راه دور با دستگاه دوم (QR)
 - [ ] ضبط ویدئو در نسخهٔ اپ

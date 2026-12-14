@@ -4,6 +4,33 @@ All notable changes to VazheGo are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 follows [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] — 2026-12-14
+
+### Added
+- Full PWA: service worker with app-shell precache, cache-first assets and
+  network-first navigations — the whole site works offline after first visit.
+- Installable app: manifest with maskable icons (192/512), app shortcuts and
+  display-override; installable on Android/Chrome, iOS/Safari and desktop.
+- Complete responsive audit across 12 pages × 6 viewport sizes
+  (320/375/414/768/1024/1280): new ≤480px header/nav/logo breakpoint,
+  compact gaps and hidden tagline — zero horizontal overflow everywhere.
+- Mobile app packaging (`apps/`): Capacitor 6 config (Android + iOS),
+  store icons (Play 512, iOS 1024 no-alpha), and the repo has everything
+  needed to wrap the live site or bundle it offline.
+- Store listing materials in Persian + English for Google Play,
+  Cafe Bazaar and App Store (`apps/store-listing/`), including an
+  App Store guideline 4.2 mitigation plan and Cafe Bazaar's Iranian
+  identity requirements.
+- Store screenshots generated at Play phone/7"/10" and iOS 6.7"
+  resolutions (home, prompter-run, dark mode, features) plus the
+  1024×500 Play feature graphic.
+- `SUBMISSION-GUIDE.md`: step-by-step publishing guide for all three stores.
+- New tests: responsive audit (12 pages × 6 sizes) and PWA suite
+  (SW activation, offline navigation, offline assets, manifest checks) —
+  60 automated checks total, all passing.
+
+[1.1.0]: https://github.com/VazheGo/vazhego.github.io/releases/tag/v1.1.0
+
 ## [1.0.0] — 2025-12-14
 
 ### Added
