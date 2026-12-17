@@ -4,6 +4,17 @@ All notable changes to VazheGo are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 follows [Semantic Versioning](https://semver.org/).
 
+## [1.4.0] — 2026-12-17
+
+- اجرای زنده در تم روشن: پس‌زمینهٔ روشن و متن تیرهٔ خوانا (تطبیق هوشمند رنگ متن با luminance)
+- لوگوی برند فلت جدید + فاویکون، آیکون‌های PWA و og-image بازساخته‌شده؛ شعار «از متن تا اجرا»
+- لوگوهای رسمی ویندوز/اپل/لینوکس/اندروید در صفحهٔ دریافت
+- حذف کامل واژه‌های تله‌پرامپتر/Teleprompter از کل سایت (فارسی و انگلیسی)؛ آدرس صفحهٔ اجرا به `/online-prompter` تغییر کرد (آدرس قبلی ریدایرکت می‌شود)
+- حذف «خانه» از منوی بالا
+- سایت v1.4: بازطراحی گرافیکی «کاربرد» و «امکانات»، فوتر جدید، کنتراست هیرو در تم روشن
+
+[1.4.0]: https://github.com/VazheGo/vazhego.github.io/releases/tag/v1.4.0
+
 ## [1.3.3] — 2026-12-14
 
 ### Changed (CI)
