@@ -76,7 +76,7 @@ async def main():
             check('use-cases: h1', 'کاربردهای واژه‌گو' in (await pg.text_content('h1')))
             check('use-cases: 6 cards', await pg.locator('.ucc').count() == 6)
             check('use-cases: 6 animated infographics', await pg.locator('.ucg').count() == 6)
-            check('use-cases: flow strip 4 steps', await pg.locator('.uc-flow-step').count() == 4)
+            check('use-cases: journey 4 steps', await pg.locator('.ucj-step').count() == 4)
             check('use-cases: 6 audience rows', await pg.locator('.uc-who').count() == 6)
             nav_h = await pg.content()
             check('header has «کاربرد» menu item', 'کاربرد' in (await pg.text_content('#mainNav')))

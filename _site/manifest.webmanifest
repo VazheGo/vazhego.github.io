@@ -1,7 +1,7 @@
 {
  "name": "واژه‌گو | VazheGo",
  "short_name": "واژه‌گو",
- "description": "تله‌پرامپتر فارسی رایگان — Free Persian teleprompter",
+ "description": "واژه‌گو فارسی رایگان، Free Persian VazheGo",
  "start_url": "/",
  "scope": "/",
  "display": "standalone",
@@ -41,7 +41,7 @@
  ],
  "shortcuts": [
   {
-   "name": "تله‌پرامپتر",
+   "name": "واژه‌گو",
    "short_name": "Prompter",
    "url": "/online-teleprompter"
   },
