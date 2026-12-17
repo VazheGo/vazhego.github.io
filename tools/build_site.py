@@ -173,7 +173,7 @@ def header(l):
     def link(slug, key):
         cur = ' aria-current="page"' if slug == 'index' else ''
         return f'<a href="{page_url(l, slug)}"{cur}>{n[key]}</a>'
-    links = (link('use-cases', 'use') + link('online-prompter', 'prompter')
+    links = (link('online-prompter', 'prompter') + link('use-cases', 'use')
              + link('features', 'features') + link('faq', 'faq') + link('downloads', 'downloads') + link('about', 'about'))
     other = 'en' if l == 'fa' else 'fa'
     other_url = page_url(other, 'index')
@@ -194,7 +194,7 @@ def footer(l):
         cols = [
             ('واژه‌گو', f'<div class="f-brand">{LOGO}<div class="f-bt">{t["brand"]}<small>از متن تا اجرا</small></div></div>'
                        '<p class="f-desc">واژه‌گوی فارسیِ رایگان و آفلاین، برای اجرای متن، ضبط ویدئو و تولید محتوای گفتاری.</p>'
-                       f'<a class="btn btn-g btn-sm" href="/online-prompter">اجرای بدون نصب</a>'),
+                       f'<a class="btn btn-a f-cta" href="/online-prompter">اجرای بدون نصب</a>'),
             ('محصول', '<a href="/use-cases">کاربردها</a><a href="/online-prompter">واژه‌گوی آنلاین</a><a href="/features">امکانات</a><a href="/downloads">دریافت اپ</a><a href="/faq">پرسش‌های پرتکرار</a>'),
             ('سازمان', '<a href="/about">دربارهٔ واژه‌گو</a><a href="https://github.com/VazheGo" rel="noopener">گیت‌هاب</a><a href="https://github.com/VazheGo/vazhego.github.io/releases" rel="noopener">انتشارها</a>'),
             ('قانونی', '<a href="/privacy">حریم خصوصی</a><a href="/terms">شرایط استفاده</a>'),
@@ -205,7 +205,7 @@ def footer(l):
         cols = [
             ('VazheGo', f'<div class="f-brand">{LOGO}<div class="f-bt">{t["brand"]}<small>From script to delivery</small></div></div>'
                         '<p class="f-desc">The free &amp; offline Persian prompter for script delivery, video recording and spoken content.</p>'
-                        '<a class="btn btn-g btn-sm" href="/en/online-prompter">Start prompting</a>'),
+                        '<a class="btn btn-a f-cta" href="/en/online-prompter">Start prompting</a>'),
             ('Product', '<a href="/en/use-cases">Use cases</a><a href="/en/online-prompter">Online prompter</a><a href="/en/features">Features</a><a href="/en/downloads">Download apps</a><a href="/en/faq">FAQ</a>'),
             ('Organization', '<a href="/en/about">About VazheGo</a><a href="https://github.com/VazheGo" rel="noopener">GitHub</a><a href="https://github.com/VazheGo/vazhego.github.io/releases" rel="noopener">Releases</a>'),
             ('Legal', '<a href="/en/privacy">Privacy</a><a href="/en/terms">Terms</a>'),
@@ -215,7 +215,7 @@ def footer(l):
     grid = ''.join(f'<div><h5>{h}</h5>{c}</div>' for h, c in cols)
     return f'''<footer class="site"><div class="wrap">
 <div class="f-grid">{grid}</div>
-<div class="f-credit">{credit}<span class="f-copy">© <span data-year>۲۰۲۶</span> {copy}</span></div>
+<div class="f-credit">{credit}</div>
 </div></footer>
 <div class="toast" role="status" aria-live="polite"></div>'''
 
@@ -1017,7 +1017,7 @@ def build():
 
     # static assets (css/js/fonts/icons) are copied from source into the output
     import shutil
-    for folder in ('css', 'js', 'fonts', 'icons'):
+    for folder in ('css', 'js', 'fonts', 'icons', 'logos'):
         src_dir = os.path.join(ROOT, 'assets', folder)
         dst_dir = os.path.join(OUT, 'assets', folder)
         if os.path.isdir(src_dir):
