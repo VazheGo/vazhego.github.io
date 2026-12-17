@@ -628,3 +628,30 @@ html[data-theme="dark"] .fstat b{color:#fff}
 .dl-mob{display:flex;align-items:center;gap:14px}
 .dl-ic.android{background:rgba(61,220,132,.12);border-color:rgba(61,220,132,.35)}
 .dl-ic .dl-svg{display:block}
+
+
+/* ---------- v1.5: run screen light theme (light bg, dark text) ---------- */
+html[data-theme="light"]{--run-bg:#F6F8FA;--run-tx:#16273D}
+html[data-theme="light"] .hero-demo .bar{color:#7C8CA0}
+html[data-theme="light"] .run-top{background:rgba(14,31,51,.045);border-bottom:1px solid var(--border)}
+html[data-theme="light"] .run-top .t{color:#16273D}
+html[data-theme="light"] .run-top button{color:#5A6B80}
+html[data-theme="light"] .run-top button:hover{color:#16273D;background:rgba(14,31,51,.07)}
+html[data-theme="light"] .run-hud{color:#5A6B80;background:rgba(14,31,51,.03)}
+html[data-theme="light"] .run-hud .tm{color:#41526B}
+html[data-theme="light"] .run-hud .spd{color:#0F766E}
+html[data-theme="light"] .prog-bar{background:rgba(14,31,51,.13)}
+html[data-theme="light"] .prog-fill{background:#0F766E}
+html[data-theme="light"] .read-line{background:linear-gradient(90deg,transparent,rgba(15,118,110,.5) 30%,rgba(15,118,110,.5) 70%,transparent)}
+html[data-theme="light"] .fab-main{background:#0F766E;color:#fff;box-shadow:0 10px 30px rgba(15,118,110,.35)}
+html[data-theme="light"] .fab-side{background:rgba(14,31,51,.07);color:#16273D;border-color:rgba(14,31,51,.16)}
+html[data-theme="light"] .fab-side:hover{background:rgba(14,31,51,.15)}
+html[data-theme="light"] .countdown{background:rgba(246,248,250,.6)}
+html[data-theme="light"] .countdown .num{color:#0F766E}
+html[data-theme="light"] .tap-hint{color:#41526B!important}
+
+/* official platform logo tiles (downloads) */
+.dl-ic img{display:block;width:30px;height:30px;object-fit:contain}
+.dl-ic.win,.dl-ic.mac,.dl-ic.linux,.dl-ic.android{background:#fff;border-color:var(--border);box-shadow:0 1px 3px rgba(14,31,51,.08)}
+html[data-theme="dark"] .dl-ic.win,html[data-theme="dark"] .dl-ic.mac,
+html[data-theme="dark"] .dl-ic.linux,html[data-theme="dark"] .dl-ic.android{border-color:rgba(255,255,255,.14)}

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="'Vazirmatn','Segoe UI',Tahoma,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1220"/><stop offset="1" stop-color="#0E1F33"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="770" y="120" width="420" height="300" rx="18"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="180" cy="90" r="190" fill="#2DD4BF" opacity=".07">
+    <animate attributeName="r" values="190;210;190" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1150" cy="560" r="150" fill="#3B82F6" opacity=".08">
+    <animate attributeName="r" values="150;170;150" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- brand -->
+  <g transform="translate(90,150)">
+    <rect width="120" height="120" rx="30" fill="#0E1F33" stroke="#2DD4BF" stroke-width="2"/>
+    <g transform="translate(0,0)">
+      <rect x="24" y="34" width="42" height="10" rx="5" fill="#F5F7FA"/>
+      <rect x="24" y="55" width="30" height="10" rx="5" fill="#F5F7FA" opacity=".72"/>
+      <rect x="24" y="76" width="21" height="10" rx="5" fill="#F5F7FA" opacity=".45"/>
+      <path d="M73.5 37 100.8 60l-27.3 22.2z" fill="#2DD4BF">
+        <animate attributeName="opacity" values="1;.55;1" dur="2.2s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="150" y="62" font-size="64" font-weight="800" fill="#F5F7FA">واژه‌گو</text>
+    <text x="150" y="62" font-size="64" font-weight="800" fill="#F5F7FA" opacity="0">VazheGo</text>
+    <text x="150" y="108" font-size="26" font-weight="600" fill="#2DD4BF">از متن تا اجرا · From script to delivery</text>
+  </g>
+
+  <text x="90" y="360" font-size="30" font-weight="700" fill="#F5F7FA">اولین پرامپتر فارسیِ رایگان و آفلاین</text>
+  <text x="90" y="398" font-size="20" fill="#93A3B8">متن‌ات جلوی دوربین روان اجرا می‌شود — بدون نصب، بدون حساب، بدون اینترنت.</text>
+
+  <!-- chips -->
+  <g font-size="18" font-weight="800">
+    <rect x="90"  y="440" width="200" height="52" rx="26" fill="#2DD4BF" opacity=".13" stroke="#2DD4BF" stroke-opacity=".4"/>
+    <text x="190"  y="473" fill="#5EEAD4" text-anchor="middle">۱۰۰٪ آفلاین</text>
+    <rect x="310" y="440" width="220" height="52" rx="26" fill="#2DD4BF" opacity=".13" stroke="#2DD4BF" stroke-opacity=".4"/>
+    <text x="420" y="473" fill="#5EEAD4" text-anchor="middle">فارسیِ درست · RTL</text>
+    <rect x="550" y="440" width="240" height="52" rx="26" fill="#2DD4BF" opacity=".13" stroke="#2DD4BF" stroke-opacity=".4"/>
+    <text x="670" y="473" fill="#5EEAD4" text-anchor="middle">صفر جمع‌آوری داده</text>
+  </g>
+
+  <!-- live prompter mock -->
+  <rect x="750" y="100" width="460" height="340" rx="20" fill="#05070C" stroke="#22303F"/>
+  <circle cx="785" cy="135" r="7" fill="#E5484D">
+    <animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="805" y="141" font-size="16" font-weight="800" fill="#E5484D" letter-spacing="3">REC</text>
+  <text x="1185" y="141" font-size="14" fill="#7C8CA0" text-anchor="end">واژه‌گو · اجرای زنده</text>
+  <line x1="770" y1="158" x2="1210" y2="158" stroke="#22303F"/>
+  <g clip-path="url(#screen)">
+    <g font-size="22" fill="#F5F7FA" text-anchor="middle" font-weight="600">
+      <g>
+        <text x="980" y="230">سلام به همهٔ بینندگان عزیز؛</text>
+        <text x="980" y="290" fill="#2DD4BF">امروز دربارهٔ واژه‌گو حرف می‌زنیم؛</text>
+        <text x="980" y="350">ابزاری که اجرای متن را ساده می‌کند؛</text>
+        <text x="980" y="410">اسکرول با سرعتِ شما هماهنگ می‌شود؛</text>
+        <text x="980" y="470">وقتی مکث می‌کنید، متن هم مکث می‌کند.</text>
+        <animateTransform attributeName="transform" type="translate" values="0 120; 0 -180" dur="12s" repeatCount="indefinite"/>
+      </g>
+    </g>
+  </g>
+  <line x1="770" y1="270" x2="1210" y2="270" stroke="#2DD4BF" stroke-opacity=".5" stroke-width="2" stroke-dasharray="2 6">
+    <animate attributeName="stroke-opacity" values=".5;.15;.5" dur="3s" repeatCount="indefinite"/>
+  </line>
+  <rect x="770" y="430" width="420" height="6" rx="3" fill="#22303F"/>
+  <rect x="770" y="430" height="6" rx="3" fill="#2DD4BF">
+    <animate attributeName="width" values="0;420;420" keyTimes="0;.8;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- bottom strip -->
+  <g font-size="17" fill="#93A3B8">
+    <text x="90" y="560">✓ نیم‌فاصله و اعداد فارسی درست   ✓ شمارش معکوس   ✓ آینهٔ شیشهٔ پرامپتر   ✓ ضبط ویدئو در نسخهٔ دسکتاپ</text>
+    <text x="90" y="596" font-size="16" fill="#5A6B80">MIT Licensed · github.com/VazheGo · vazhego.github.io</text>
+  </g>
+</svg>

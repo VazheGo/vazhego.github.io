@@ -43,11 +43,11 @@
   {
    "name": "واژه‌گو",
    "short_name": "Prompter",
-   "url": "/online-teleprompter"
+   "url": "/online-prompter"
   },
   {
-   "name": "Teleprompter (EN)",
-   "url": "/en/online-teleprompter"
+   "name": "Prompter (EN)",
+   "url": "/en/online-prompter"
   }
  ]
 }

@@ -51,7 +51,7 @@ async def main():
             check('back to light', await pg.evaluate('document.documentElement.getAttribute("data-theme")') == 'light')
 
             # ---------- prompter fa ----------
-            await pg.goto(BASE + '/online-teleprompter.html', wait_until='networkidle')
+            await pg.goto(BASE + '/online-prompter.html', wait_until='networkidle')
             await pg.fill('#pText', 'این یک متن فارسی با نیم‌فاصله می‌نویسم و اعداد ۱۲۳۴ تست می‌شود.\nخط دوم پاراگراف است.')
             await pg.wait_for_timeout(300)
             st = await pg.inner_text('#stWords')
@@ -87,7 +87,7 @@ async def main():
             await pg2.wait_for_timeout(500)
             check('lang-switch lands fa', await pg2.evaluate('[document.documentElement.lang, document.documentElement.dir]') == ['fa', 'rtl'])
             # en prompter
-            await pg2.goto(BASE + '/en/online-teleprompter.html', wait_until='networkidle')
+            await pg2.goto(BASE + '/en/online-prompter.html', wait_until='networkidle')
             await pg2.fill('#pText', 'Hello world, this is a longer English test script for scrolling.\n' + 'Second paragraph with more words to keep the engine busy during the measurement window.\n' * 3)
             await pg2.click('#btnRun'); await pg2.wait_for_timeout(3600)
             t1 = await pg2.evaluate('document.getElementById("runText").style.transform')
@@ -115,7 +115,7 @@ async def main():
             await pgm.click('#burgerBtn'); await pgm.wait_for_timeout(300)
             check('mobile fa: burger menu', await pgm.locator('nav.main.open').count() == 1)
             await pgm.screenshot(path='/tmp/render2/va06-mobile-fa.png')
-            await pgm.goto(BASE + '/online-teleprompter.html', wait_until='networkidle')
+            await pgm.goto(BASE + '/online-prompter.html', wait_until='networkidle')
             await pgm.fill('#pText', 'متن موبایل تست اسکرول است.')
             await pgm.click('#btnRun'); await pgm.wait_for_timeout(3600)
             t1 = await pgm.evaluate('document.getElementById("runText").style.transform')

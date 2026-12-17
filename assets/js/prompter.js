@@ -139,7 +139,16 @@ function closeRun() {
 function applyStyle() {
   el.runText.style.fontSize = P.size + 'px';
   el.runText.style.lineHeight = P.lineH;
-  el.runText.style.color = P.color;
+  el.runText.style.color = textColor();
+
+  function textColor() {
+    // light theme: very light text is unreadable on the light surface — darken it
+    var col = P.color || '#F5F7FA';
+    if (document.documentElement.getAttribute('data-theme') !== 'light') return col;
+    var r = parseInt(col.substr(1, 2), 16), g = parseInt(col.substr(3, 2), 16), b = parseInt(col.substr(5, 2), 16);
+    var lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+    return lum > 0.5 ? '#16273D' : col;
+  }
   el.runText.style.paddingLeft = el.runText.style.paddingRight = (P.margin + 4) + '%';
   el.viewport.style.transform = P.mirror ? 'scaleX(-1)' : '';
   el.readLine.style.opacity = P.indic ? .9 : 0;

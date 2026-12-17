@@ -14,19 +14,20 @@ FA_DIGITS = '۰۱۲۳۴۵۶۷۸۹'
 def fa(n): return ''.join(FA_DIGITS[int(c)] if c.isdigit() else c for c in str(n))
 
 # ---------------------------------------------------------------- logo svg
-# New brand mark: a pen-nib whose stroke flows into speech waves، «واژه» spoken on camera.
+# Brand mark (flat): script lines flowing into a play arrow — «متن» runs.
 LOGO = '''<svg class="mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-<rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="#0E1F33"/>
-<path d="M8.5 24.5c2.6 0 3.7-6.4 5.9-6.4 2.2 0 2.7 6.4 5.3 6.4 1.9 0 2.7-3.7 4-3.7 1.1 0 1.7 2 3.1 2" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" fill="none"/>
-<path d="M25.2 13.5l3.8-3.2v6.4z" fill="#2DD4BF"/>
-<path d="M27.4 19.8c1.3 0 2.1 1.8 3.5 1.8M27.4 23.4c.9 0 1.4 1.2 2.3 1.2" stroke="#2DD4BF" stroke-width="1.7" stroke-linecap="round"/>
+<rect width="40" height="40" rx="11" fill="#0E1F33"/>
+<rect x="8" y="11.4" width="14" height="3.4" rx="1.7" fill="#F5F7FA"/>
+<rect x="8" y="18.3" width="10" height="3.4" rx="1.7" fill="#F5F7FA" opacity=".72"/>
+<rect x="8" y="25.2" width="7" height="3.4" rx="1.7" fill="#F5F7FA" opacity=".45"/>
+<path d="M24.5 12.6 33.6 20l-9.1 7.4z" fill="#2DD4BF"/>
 </svg>'''
 
 PLOGO = {
- 'win': '<svg width="30" height="30" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path fill="#0078D4" d="M6 12.6 22.5 10.3v14.9H6zM24.6 10 42 7.6v17.6H24.6zM6 28.3h16.5v14.9L6 40.9zM24.6 28.3H42V46l-17.4-2.5z"/></svg>',
- 'mac': '<svg width="30" height="30" viewBox="0 0 48 48" fill="#111" aria-hidden="true" style="filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))"><path d="M39.5 25.8c0-4.3 3.5-6.4 3.7-6.5-2-2.9-5.1-3.3-6.2-3.3-2.7-.3-5.1 1.5-6.4 1.5-1.3 0-3.4-1.5-5.6-1.4-2.9 0-5.5 1.6-7 4.2-2.9 5.1-.8 12.7 2.1 16.9 1.4 2 3.1 4.3 5.3 4.2 2.1-.1 2.9-1.4 5.5-1.4 2.6 0 3.3 1.4 5.5 1.3 2.3 0 3.8-2.1 5.2-4.1 1.6-2.3 2.3-4.6 2.3-4.7-.1 0-4.4-1.7-4.4-6.7zM35 12.6c1.2-1.4 2-3.4 1.8-5.3-1.7.1-3.8 1.1-5 2.5-1.1 1.3-2 3.3-1.8 5.2 1.9.2 3.9-1 5-2.4z"/></svg>',
- 'linux': '<svg width="30" height="30" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path fill="#111" d="M24.2 7.5c-2.9 0-4.9 2.6-5 5.6-.1 2.1.4 3.4.3 5.3-.1 1.4-1.1 2.6-1.8 4.2-.8 1.8-2 3.6-2 5.9 0 3.9 2.4 8.5 5.4 11.6.7.7 1.6.9 2.6.9-.9 0-1.6 1.9-1.6 3.2 0 1.9 1.5 3.1 3.2 3.1h-.3c1.7 0 3.2-1.2 3.2-3.1 0-1.3-.7-3.2-1.6-3.2 1 0 1.9-.2 2.6-.9 3-3.1 5.4-7.7 5.4-11.6 0-2.3-1.2-4.1-2-5.9-.7-1.6-1.7-2.8-1.8-4.2-.1-1.9.4-3.2.3-5.3-.1-3-2.1-5.6-5-5.6z"/><circle cx="21.6" cy="12.8" r="1.3" fill="#fff"/><circle cx="26.7" cy="12.8" r="1.3" fill="#fff"/><path fill="#E5A50A" d="M24 2.2c-4.5 0-7.7 3.5-7.8 7.5 0 1.1.2 1.9.3 2.7h15c.1-.8.3-1.6.3-2.7 0-4-3.3-7.5-7.8-7.5z" opacity="0" /><path fill="#E5A50A" d="M18.6 4.9c1.4-1.2 3.3-1.9 5.4-1.9 2.1 0 4 .7 5.4 1.9l-1.2 1.6c-1.1-.9-2.6-1.4-4.2-1.4-1.6 0-3.1.5-4.2 1.4z"/></svg>',
- 'android': '<svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path fill="#3DDC84" d="M14.4 20.2c0-1.2 1-2.2 2.2-2.2s2.2 1 2.2 2.2v11.3c0 1.2-1 2.2-2.2 2.2s-2.2-1-2.2-2.2zM29.2 20.2c0-1.2 1-2.2 2.2-2.2s2.2 1 2.2 2.2v11.3c0 1.2-1 2.2-2.2 2.2s-2.2-1-2.2-2.2z"/><path fill="#3DDC84" d="M17.5 33.5c0 2.3 1.9 4.2 4.2 4.2v5.1c0 1.2 1 2.2 2.2 2.2s2.2-1 2.2-2.2v-5.1h2.4v5.1c0 1.2 1 2.2 2.2 2.2s2.2-1 2.2-2.2v-5.1c2.3 0 4.2-1.9 4.2-4.2V20.9H17.5z"/><path fill="#3DDC84" d="M35.2 19.3c-.4-5.2-4.7-8.9-10.5-9.4l1.4-2.8c.2-.4 0-.9-.4-1.1-.4-.2-.9 0-1.1.4l-1.5 3c-.3 0-.7-.1-1-.1h-.2l-1.5-3c-.2-.4-.7-.6-1.1-.4-.4.2-.6.7-.4 1.1l1.4 2.9c-5.8.6-10 4.2-10.4 9.4v.5h25.1zM19.6 14.7c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9zm8.8 0c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z"/><path fill="#073042" d="M35.2 20.9v9.4c0 1.2 1 2.2 2.2 2.2s2.2-1 2.2-2.2v-9.4c0-1.2-1-2.2-2.2-2.2-1.2 0-2.2 1-2.2 2.2zM10.8 20.9v9.4c0 1.2 1 2.2 2.2 2.2s2.2-1 2.2-2.2v-9.4c0-1.2-1-2.2-2.2-2.2-1.2 0-2.2 1-2.2 2.2z"/></svg>',
+ 'win': '<img src="/assets/logos/win.png" alt="Windows" width="30" height="30" loading="lazy">',
+ 'mac': '<img src="/assets/logos/apple.png" alt="Apple" width="30" height="30" loading="lazy">',
+ 'linux': '<img src="/assets/logos/linux.png" alt="Linux" width="30" height="30" loading="lazy">',
+ 'android': '<img src="/assets/logos/android.png" alt="Android" width="30" height="30" loading="lazy">',
 }
 
 IC = {
@@ -45,28 +46,28 @@ IC = {
 }
 
 # ---------------------------------------------------------------- content
-# SLOGAN: «از متن، تا اجرای بی‌نقص»، short, professional, works in EN as "From script to flawless delivery"
+# SLOGAN: «از متن تا اجرا» — short, works in EN as "From script to delivery"
 T = {
  'fa': {
-   'brand': 'واژه‌گو', 'tag': 'از متن، تا اجرای بی‌نقص', 'title_home': 'واژه‌گو، اولین واژه‌گوی فارسی رایگان و آفلاین',
+   'brand': 'واژه‌گو', 'tag': 'از متن تا اجرا', 'title_home': 'واژه‌گو، اولین واژه‌گوی فارسی رایگان و آفلاین',
    'h1': 'اولین واژه‌گو <em>فارسیِ</em> رایگان و آفلاین',
    'lead': 'واژه‌گو متن شما را جلوی دوربین اجرا می‌کند: اسکرول روان، نیم‌فاصله و اعداد فارسیِ درست و کارکرد کامل بدون اینترنت. بدون نصب، بدون حساب، بدون ارسال متن به هیچ سروری.',
    'first_pill': 'اولین واژه‌گوی فارسیِ رایگان و آفلاین',
    'cta': 'شروع اجرا، بدون نصب', 'cta2': 'متن‌ها و امکانات',
    'b1': ('۱۰۰٪','دسترسی آفلاین'), 'b2': ('بدون','نیاز به حساب'), 'b3': ('RTL','فارسی صحیح'), 'b4': ('محلی','حریم خصوصی'),
-   'nav': {'home':'خانه','use':'کاربرد','prompter':'واژه‌گو','features':'امکانات','faq':'پرسش‌ها','downloads':'دریافت','about':'درباره'},
+   'nav': {'home':'خانه','use':'کاربرد','prompter':'اجرای آنلاین','features':'امکانات','faq':'پرسش‌ها','downloads':'دریافت','about':'درباره'},
    'demo_bar': 'اجرای زنده · واژه‌گو',
    'demo': ['سلام به همهٔ بینندگان عزیز؛','امروز قراره دربارهٔ «واژه‌گو» حرف بزنیم؛','ابزاری که اجرای متن جلوی دوربین را ساده می‌کند.','<span class="cur">اسکرول با سرعتِ شما هماهنگ می‌شود؛</span>','وقتی مکث می‌کنید، متن هم مکث می‌کند.','نیم‌فاصله، اعداد فارسی و متن ترکیبی درست نمایش داده می‌شوند.','پس شروع کنیم!'],
    'stats': [('۱۰','سطح سرعت اسکرول'), ('۱۰۰٪','آفلاین بعد از اولین اجرا'), ('۰','دادهٔ جمع‌آوری‌شده'), ('۲','زبان: فارسی و انگلیسی')],
  },
  'en': {
-   'brand': 'VazheGo', 'tag': 'From script to flawless delivery', 'title_home': 'VazheGo — The first free & offline Persian teleprompter',
+   'brand': 'VazheGo', 'tag': 'From script to delivery', 'title_home': 'VazheGo — The first free & offline Persian prompter',
    'h1': 'The first <em>free & offline</em> Persian VazheGo',
    'lead': 'VazheGo performs your script on camera: smooth scrolling, correct half-spaces and Persian digits, and full offline capability. No install, no account — your script never leaves your browser.',
    'first_pill': 'The first free & offline Persian VazheGo',
    'cta': 'Start prompting, no install', 'cta2': 'Features',
    'b1': ('100%','offline capable'), 'b2': ('No','account needed'), 'b3': ('RTL','done right'), 'b4': ('Local','privacy-first'),
-   'nav': {'home':'Home','use':'Use Cases','prompter':'Teleprompter','features':'Features','faq':'FAQ','downloads':'Download','about':'About'},
+   'nav': {'home':'Home','use':'Use Cases','prompter':'Prompter','features':'Features','faq':'FAQ','downloads':'Download','about':'About'},
    'demo_bar': 'Live preview · VazheGo',
    'demo': ['Hello and welcome!','Today we are talking about VazheGo,','a prompter that makes on-camera delivery simple.','<span class="cur">The scroll follows your pace;</span>','pause, and the text pauses with you.','Half-spaces, Persian digits and mixed text render correctly.','Let’s begin!'],
    'stats': [('10','scroll speed levels'), ('100%','offline after first load'), ('0','data collected'), ('2','languages: fa + en')],
@@ -80,11 +81,11 @@ def lang_dir(l): return 'rtl' if l == 'fa' else 'ltr'
 PAGES = {
   'index': {'fa': {'title': 'واژه‌گو، اولین واژه‌گوی فارسی رایگان و آفلاین | اجرای متن جلوی دوربین',
                    'desc': 'اولین واژه‌گوی فارسیِ رایگان و آفلاین: متن را اجرا کنید، جلوی دوربین روان صحبت کنید و ویدئو ضبط کنید. بدون نصب و حساب؛ با نیم‌فاصله و اعداد فارسیِ درست.'},
-            'en': {'title': 'VazheGo — The First Free & Offline Persian Teleprompter | Script Reading',
+            'en': {'title': 'VazheGo — The First Free & Offline Persian Prompter | Script Reading',
                    'desc': 'The first free and offline Persian VazheGo: perform your script, speak fluently on camera and record video. No install, no account, correct RTL rendering.'}},
-  'online-teleprompter': {'fa': {'title': 'واژه‌گوی آنلاین فارسی، رایگان و آفلاین | واژه‌گو',
+  'online-prompter': {'fa': {'title': 'واژه‌گوی آنلاین فارسی، رایگان و آفلاین | واژه‌گو',
                                   'desc': 'واژه‌گوی آنلاین فارسی: متن را وارد کنید، سرعت و فونت را تنظیم کنید و با اسکرول روان اجرا کنید. شمارش معکوس، آینه، تمام‌صفحه و میان‌برهای کیبورد.'},
-                           'en': {'title': 'Free Online Teleprompter — Persian RTL | VazheGo',
+                           'en': {'title': 'Free Online Prompter — Persian RTL | VazheGo',
                                   'desc': 'Free online VazheGo tuned for Persian: paste your script, set speed and font, and deliver with smooth scrolling. Countdown, mirroring, fullscreen and keyboard shortcuts.'}},
   'features': {'fa': {'title': 'امکانات واژه‌گو، اسکرول، ضبط، فارسی درست، آفلاین',
                        'desc': 'امکانات واژه‌گو: اسکرول روان با ۱۰ سطح سرعت، آینه برای شیشهٔ واژه‌گو، شمارش معکوس، نرمال‌سازی متن فارسی و کارکرد آفلاین کامل.'},
@@ -92,7 +93,7 @@ PAGES = {
                       'desc': 'VazheGo features: smooth scrolling with 10 speed levels, beam-splitter mirroring, countdown, Persian text normalization and full offline capability.'}},
   'faq': {'fa': {'title': 'پرسش‌های پرتکرار دربارهٔ واژه‌گو',
                   'desc': 'پاسخ پرسش‌های رایج دربارهٔ واژه‌گو: کارکرد آفلاین، ذخیره‌سازی محلی، نیم‌فاصله و اعداد فارسی، فرمت ضبط و سرعت اسکرول.'},
-          'en': {'title': 'VazheGo FAQ, Free Persian Teleprompter',
+          'en': {'title': 'VazheGo FAQ, Free Persian Prompter',
                  'desc': 'Answers about VazheGo: offline use, local storage, half-spaces and Persian digits, recording format and scroll speed.'}},
   'about': {'fa': {'title': 'دربارهٔ واژه‌گو، مأموریت و چشم‌انداز',
                     'desc': 'واژه‌گو می‌خواهد استودیوی هوشمند محتوای گفتاری فارسی باشد؛ داستان، مأموریت و اصول محصول.'},
@@ -172,7 +173,7 @@ def header(l):
     def link(slug, key):
         cur = ' aria-current="page"' if slug == 'index' else ''
         return f'<a href="{page_url(l, slug)}"{cur}>{n[key]}</a>'
-    links = (link('index', 'home') + link('use-cases', 'use') + link('online-teleprompter', 'prompter')
+    links = (link('use-cases', 'use') + link('online-prompter', 'prompter')
              + link('features', 'features') + link('faq', 'faq') + link('downloads', 'downloads') + link('about', 'about'))
     other = 'en' if l == 'fa' else 'fa'
     other_url = page_url(other, 'index')
@@ -191,10 +192,10 @@ def footer(l):
     t = T[l]
     if l == 'fa':
         cols = [
-            ('واژه‌گو', f'<div class="f-brand">{LOGO}<div class="f-bt">{t["brand"]}<small>از متن، تا اجرای بی‌نقص</small></div></div>'
+            ('واژه‌گو', f'<div class="f-brand">{LOGO}<div class="f-bt">{t["brand"]}<small>از متن تا اجرا</small></div></div>'
                        '<p class="f-desc">واژه‌گوی فارسیِ رایگان و آفلاین، برای اجرای متن، ضبط ویدئو و تولید محتوای گفتاری.</p>'
-                       f'<a class="btn btn-g btn-sm" href="/online-teleprompter">اجرای بدون نصب</a>'),
-            ('محصول', '<a href="/use-cases">کاربردها</a><a href="/online-teleprompter">واژه‌گوی آنلاین</a><a href="/features">امکانات</a><a href="/downloads">دریافت اپ</a><a href="/faq">پرسش‌های پرتکرار</a>'),
+                       f'<a class="btn btn-g btn-sm" href="/online-prompter">اجرای بدون نصب</a>'),
+            ('محصول', '<a href="/use-cases">کاربردها</a><a href="/online-prompter">واژه‌گوی آنلاین</a><a href="/features">امکانات</a><a href="/downloads">دریافت اپ</a><a href="/faq">پرسش‌های پرتکرار</a>'),
             ('سازمان', '<a href="/about">دربارهٔ واژه‌گو</a><a href="https://github.com/VazheGo" rel="noopener">گیت‌هاب</a><a href="https://github.com/VazheGo/vazhego.github.io/releases" rel="noopener">انتشارها</a>'),
             ('قانونی', '<a href="/privacy">حریم خصوصی</a><a href="/terms">شرایط استفاده</a>'),
         ]
@@ -202,10 +203,10 @@ def footer(l):
         copy = 'واژه‌گو'
     else:
         cols = [
-            ('VazheGo', f'<div class="f-brand">{LOGO}<div class="f-bt">{t["brand"]}<small>From script to flawless delivery</small></div></div>'
+            ('VazheGo', f'<div class="f-brand">{LOGO}<div class="f-bt">{t["brand"]}<small>From script to delivery</small></div></div>'
                         '<p class="f-desc">The free &amp; offline Persian prompter for script delivery, video recording and spoken content.</p>'
-                        '<a class="btn btn-g btn-sm" href="/en/online-teleprompter">Start prompting</a>'),
-            ('Product', '<a href="/en/use-cases">Use cases</a><a href="/en/online-teleprompter">Online prompter</a><a href="/en/features">Features</a><a href="/en/downloads">Download apps</a><a href="/en/faq">FAQ</a>'),
+                        '<a class="btn btn-g btn-sm" href="/en/online-prompter">Start prompting</a>'),
+            ('Product', '<a href="/en/use-cases">Use cases</a><a href="/en/online-prompter">Online prompter</a><a href="/en/features">Features</a><a href="/en/downloads">Download apps</a><a href="/en/faq">FAQ</a>'),
             ('Organization', '<a href="/en/about">About VazheGo</a><a href="https://github.com/VazheGo" rel="noopener">GitHub</a><a href="https://github.com/VazheGo/vazhego.github.io/releases" rel="noopener">Releases</a>'),
             ('Legal', '<a href="/en/privacy">Privacy</a><a href="/en/terms">Terms</a>'),
         ]
@@ -266,7 +267,7 @@ def home_content(l):
 <div class="step card"><span class="n">۲</span><h4>تنظیم کنید</h4><p>فونت، سرعت، فاصلهٔ خطوط، رنگ و حاشیه را تنظیم و در همان صفحه تست کنید.</p></div>
 <div class="step card"><span class="n">۳</span><h4>اجرا کنید</h4><p>شمارش معکوس، اسکرول روان، مکث با لمس و تمام‌صفحه، جلوی دوربین روان صحبت کنید.</p></div>
 </div>'''
-        pipeline = f'''<h2>از متن تا اجرای بی‌نقص، در یک نگاه</h2>
+        pipeline = f'''<h2>از متن تا اجرا، در یک نگاه</h2>
 <section class="infographic card" aria-label="چهار مرحله اجرا">
 <div class="pipe">
   <div class="pipe-step"><div class="pipe-ic">{IC['doc']}</div><b>۱. متن</b><span>متن فارسی را بنویسید یا جای‌گذاری کنید</span><div class="pipe-anim lines"><i></i><i></i><i></i></div></div>
@@ -329,7 +330,7 @@ def home_content(l):
 <div><div class="ic">{IC['bolt']}</div><h4>Light &amp; fast</h4><p>No heavy frameworks; under 100 KB of JavaScript and instant loading.</p></div>
 </div>
 </section>'''
-    prompter_url = page_url(l, 'online-teleprompter')
+    prompter_url = page_url(l, 'online-prompter')
     first_badge = f'<div class="first-pill">{t["first_pill"]} <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 11-13h-7l1-7z"/></svg></div>'
     return f'''<div class="hero">
 <div class="hero-bg" aria-hidden="true"><i class="hb hb1"></i><i class="hb hb2"></i><i class="hb hb3"></i><span class="dots"></span></div>
@@ -530,7 +531,7 @@ def features_html(l):
             '<div class="fstats">' + stat_band + '</div></section>\n'
             '<div class="fcards">' + fcards + '</div>\n'
             '<section class="card rm-wrap"><h2>' + roadmap_h + '</h2><div class="rm-trail">' + roadmap_items + '</div></section>\n'
-            '<div class="uc-cta"><a class="btn btn-a" href="' + page_url(l, 'online-teleprompter') + '">' + cta + '</a>'
+            '<div class="uc-cta"><a class="btn btn-a" href="' + page_url(l, 'online-prompter') + '">' + cta + '</a>'
             '<a class="btn btn-g" href="' + page_url(l, 'downloads') + '">' + cta2 + '</a></div>')
 
 FAQ_FA = [
@@ -584,10 +585,10 @@ FAQ_FA = [
 ]
 
 FAQ_EN = [
- ('General', 'What makes VazheGo different from other teleprompters?',
+ ('General', 'What makes VazheGo different from other tools?',
   'VazheGo is the first free and offline Persian VazheGo: it renders Persian correctly (half-spaces, digits, RTL), works with no account, never sends your script to any server, and runs fully offline after the first visit.'),
  ('General', 'What is VazheGo?',
-  'A web-based teleprompter that scrolls your script at your chosen pace so you can speak fluently on camera for video, presentations and recorded lessons, without memorizing lines.'),
+  'VazheGo scrolls your script at your chosen pace so you can speak fluently on camera for video, presentations and recorded lessons, without memorizing lines.'),
  ('General', 'Is VazheGo really free?',
   'Yes, completely free and open source (MIT) under the VazheGo GitHub organization. No subscription, no account, no "pro" tier.'),
  ('General', 'Who uses VazheGo?',
@@ -697,7 +698,7 @@ def about_html(l):
 <h2>پیوند با ما</h2>
 <p>پیشنهاد، گزارش خطا یا مشارکت؟ مخزن پروژه را ببینید: <a href="https://github.com/VazheGo/vazhego.github.io" rel="noopener">VazheGo/vazhego.github.io</a>. دامنهٔ رسمی vazhego.ir در آینده به همین سایت متصل می‌شود.</p>'''
     return '''<h1>About VazheGo</h1>
-<p>VazheGo started in 2025 with a simple observation: Persian speakers record on camera as much as anyone else: courses, social content, company messages — yet existing teleprompters either render RTL incorrectly or push user data to the cloud. VazheGo was built Persian-first, offline-friendly and privacy-respecting from day one.</p>
+<p>VazheGo started in 2025 with a simple observation: Persian speakers record on camera as much as anyone else: courses, social content, company messages — yet existing tools either render RTL incorrectly or push user data to the cloud. VazheGo was built Persian-first, offline-friendly and privacy-respecting from day one.</p>
 <h2>Mission</h2>
 <p>To build the intelligent spoken-content studio for Persian creators, from today’s free prompter to voice-following and automatic subtitles on the roadmap. Our long-term vision: every Persian content creator deserves tooling as good as the world’s best, and more native than any of it.</p>
 <h2>Principles</h2>
@@ -795,7 +796,7 @@ def use_cases_html(l):
         '<div class="ucj-step"><span class="ucj-n">' + str(i + 1) + '</span><div><b>' + a + '</b><span>' + b + '</span></div></div>'
         for i, (a, b) in enumerate(journey))
     who_rows = ''.join('<div class="uc-who"><b>' + a + '</b><span>' + b + '</span></div>' for a, b in who)
-    prompter_url = page_url(l, 'online-teleprompter')
+    prompter_url = page_url(l, 'online-prompter')
 
     return ('<section class="uc-hero"><h1>' + h1 + '</h1><p class="lead">' + intro + '</p>'
             '<div class="uc-chips">' + chips + '</div></section>\n'
@@ -854,7 +855,7 @@ def downloads_html(l):
         all_h = 'All releases'
         all_p = 'Every VazheGo version ships with all desktop and mobile packages on the GitHub releases page.'
 
-    prompter_url = page_url(l, 'online-teleprompter')
+    prompter_url = page_url(l, 'online-prompter')
     plat_cards = ''.join(
         '<a class="dlc card" href="' + REL + '" rel="noopener" target="_blank">'
         '<div class="dl-ic ' + k + '">' + PLOGO[k] + '</div>'
@@ -941,14 +942,14 @@ def jsonld(l, slug):
     if slug == 'index':
         soft = {
             '@context': 'https://schema.org', '@type': 'SoftwareApplication',
-            'name': 'VazheGo Teleprompter', 'alternateName': 'واژه‌گو',
+            'name': 'VazheGo', 'alternateName': 'واژه‌گو',
             'applicationCategory': 'MultimediaApplication', 'operatingSystem': 'Any (Web Browser)',
             'inLanguage': ['fa', 'en'],
-            'url': SITE_URL + page_url(l, 'online-teleprompter'),
+            'url': SITE_URL + page_url(l, 'online-prompter'),
             'description': m['desc'],
             'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
             'featureList': [
-                'Persian RTL teleprompter with correct half-space rendering',
+                'Persian RTL prompter with correct half-space rendering',
                 '10-level auto scrolling speed with live adjustment',
                 'Timed-duration mode and manual drag scrolling',
                 'Horizontal mirroring for beam-splitter glass',
@@ -1025,7 +1026,7 @@ def build():
             shutil.copytree(src_dir, dst_dir)
     for l in ('fa', 'en'):
         for slug, fn in [('index', home_content),
-                         ('online-teleprompter', prompter_app_html),
+                         ('online-prompter', prompter_app_html),
                          ('use-cases', use_cases_html),
                          ('downloads', downloads_html),
                          ('features', features_html),
@@ -1036,7 +1037,7 @@ def build():
             html_out = make_page(l, slug, fn(l),
                                  extra_head=f'<script type="application/ld+json">{jsonld(l, slug)}</script>')
             # set lang marker for prompter js
-            if slug == 'online-teleprompter':
+            if slug == 'online-prompter':
                 html_out = html_out.replace('<script src="/assets/js/site.js" defer>',
                                             f'<script>window.__lang="{l}";</script><script src="/assets/js/site.js" defer>')
             path = page_url(l, slug)
@@ -1049,6 +1050,17 @@ def build():
                 write(path + 'index.html', html_out)
             else:
                 write(path + '.html' if not path.endswith('.html') else path, html_out)
+
+    # redirects from the pre-1.5 slug (online-teleprompter) so old links keep working
+    for _old, _new in [('/online-teleprompter.html', '/online-prompter.html'),
+                       ('/en/online-teleprompter.html', '/en/online-prompter.html')]:
+        _lang = 'en' if _old.startswith('/en') else 'fa'
+        write(_old, '<!DOCTYPE html><html lang="' + _lang + '"><head><meta charset="UTF-8">'
+              '<meta http-equiv="refresh" content="0;url=' + _new + '">'
+              '<link rel="canonical" href="' + SITE_URL + _new + '">'
+              '<title>VazheGo</title></head><body>'
+              '<script>location.replace("' + _new + '")</script>'
+              '<p><a href="' + _new + '">VazheGo</a></p></body></html>')
 
     # robots.txt
     write('/robots.txt',
@@ -1075,18 +1087,18 @@ def build():
     # llms.txt (GEO)
     llms = '''# VazheGo (واژه‌گو)
 
-> The first free and offline Persian VazheGo, from script to flawless delivery. Open source (MIT), local-first, privacy-respecting. Bilingual: Persian (fa-IR, RTL) and English. Slogan: «از متن، تا اجرای بی‌نقص» / "From script to flawless delivery". Built by Amir Motefaker (https://amirmotefaker.ir) for Iran and Persian speakers worldwide.
+> The first free and offline Persian prompter — از متن تا اجرا / From script to delivery. Open source (MIT), local-first, privacy-respecting. Bilingual: Persian (fa-IR, RTL) and English. Built by Amir Motefaker (https://amirmotefaker.ir) for Iran and Persian speakers worldwide.
 
-VazheGo is a browser-based teleprompter tuned for Persian: correct RTL rendering with preserved half-spaces (U+200C) and Persian digits, smooth requestAnimationFrame scrolling with 10 speed levels, timed-duration mode, manual drag, paragraph jumps, beam-splitter mirroring, countdown, fullscreen, and keyboard shortcuts (Space, arrows, PageUp/Down, F, M, Esc). Scripts are stored only in the browser's localStorage; nothing is sent to any server. The project is open source (MIT) under the VazheGo GitHub organization, hosted on GitHub Pages; the vazhego.ir domain will point to the same site later.
+VazheGo is a browser-based prompter tuned for Persian: correct RTL rendering with preserved half-spaces (U+200C) and Persian digits, smooth requestAnimationFrame scrolling with 10 speed levels, timed-duration mode, manual drag, paragraph jumps, beam-splitter mirroring, countdown, fullscreen, and keyboard shortcuts (Space, arrows, PageUp/Down, F, M, Esc). Scripts are stored only in the browser\'s localStorage; nothing is sent to any server. The project is open source (MIT) under the VazheGo GitHub organization, hosted on GitHub Pages.
 
 ## Pages
 - [Home (Persian)](https://vazhego.github.io/): overview and quick start
-- [Online Teleprompter (Persian)](https://vazhego.github.io/online-teleprompter): the free prompter app
+- [VazheGo Online (Persian)](https://vazhego.github.io/online-prompter): the free prompter app
 - [Features (Persian)](https://vazhego.github.io/features): capability list and roadmap
 - [FAQ (Persian)](https://vazhego.github.io/faq): common questions with FAQPage structured data
 - [About (Persian)](https://vazhego.github.io/about): mission and principles
 - [Home (English)](https://vazhego.github.io/en/): English overview
-- [Online Teleprompter (English)](https://vazhego.github.io/en/online-teleprompter)
+- [VazheGo Online (English)](https://vazhego.github.io/en/online-prompter)
 - [Features (English)](https://vazhego.github.io/en/features)
 - [FAQ (English)](https://vazhego.github.io/en/faq)
 - [About (English)](https://vazhego.github.io/en/about)
@@ -1094,13 +1106,14 @@ VazheGo is a browser-based teleprompter tuned for Persian: correct RTL rendering
 
 ## Key facts
 - Name: VazheGo / واژه‌گو
-- Version: 1.2.0
+- Version: 1.4.0
 - License: MIT (code), OFL (Vazirmatn font)
 - Stack: static HTML/CSS/JS, no backend, no tracking
 - Organization: https://github.com/VazheGo
 - Contact: open an issue on GitHub
 '''
     write('/llms.txt', llms)
+
 
     # manifest
     write('/manifest.webmanifest', json.dumps({
@@ -1117,8 +1130,8 @@ VazheGo is a browser-based teleprompter tuned for Persian: correct RTL rendering
             {'src': '/assets/icons/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'},
         ],
         'shortcuts': [
-            {'name': 'واژه‌گو', 'short_name': 'Prompter', 'url': '/online-teleprompter'},
-            {'name': 'Teleprompter (EN)', 'url': '/en/online-teleprompter'},
+            {'name': 'واژه‌گو', 'short_name': 'Prompter', 'url': '/online-prompter'},
+            {'name': 'Prompter (EN)', 'url': '/en/online-prompter'},
         ],
     }, ensure_ascii=False, indent=1))
 

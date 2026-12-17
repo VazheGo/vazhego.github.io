@@ -1,16 +1,16 @@
 /* ==========================================================================
    واژه‌گو | VazheGo — service worker (offline-first PWA)
    Strategy: app-shell precache + runtime cache-first for static assets,
-   network-first fallback-cache for navigations. Persian teleprompter works
+   network-first fallback-cache for navigations. Persian prompter works
    fully offline after first visit.
    ========================================================================== */
 'use strict';
 
-var VERSION = 'vazhego-v1.1.0';
+var VERSION = 'vazhego-v1.4.0';
 var SHELL = [
   '/',
   '/index.html',
-  '/online-teleprompter.html',
+  '/online-prompter.html',
   '/features.html',
   '/faq.html',
   '/about.html',
@@ -18,7 +18,7 @@ var SHELL = [
   '/terms.html',
   '/404.html',
   '/en',
-  '/en/online-teleprompter.html',
+  '/en/online-prompter.html',
   '/en/features.html',
   '/en/faq.html',
   '/en/about.html',

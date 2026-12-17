@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" font-family="'Vazirmatn','Segoe UI',Tahoma,sans-serif">
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#2DD4BF"/></marker></defs>
+  <rect width="1280" height="360" rx="0" fill="#F6F8FA"/>
+
+  <!-- step 1: script -->
+  <g transform="translate(70,60)">
+    <rect width="220" height="180" rx="18" fill="#fff" stroke="#DFE6EE" stroke-width="2"/>
+    <rect x="30" y="34" width="120" height="12" rx="6" fill="#16273D" opacity=".85"/>
+    <rect x="30" y="60" width="160" height="12" rx="6" fill="#16273D" opacity=".55">
+      <animate attributeName="width" values="160;120;160" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="30" y="86" width="90" height="12" rx="6" fill="#2DD4BF" opacity=".8"/>
+    <rect x="30" y="112" width="130" height="12" rx="6" fill="#16273D" opacity=".35"/>
+    <text x="110" y="165" font-size="19" font-weight="800" fill="#16273D" text-anchor="middle">۱. متن</text>
+  </g>
+
+  <line x1="305" y1="150" x2="345" y2="150" stroke="#2DD4BF" stroke-width="3" marker-end="url(#ah)">
+    <animate attributeName="stroke-opacity" values="1;.35;1" dur="1.6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- step 2: tune -->
+  <g transform="translate(360,60)">
+    <rect width="220" height="180" rx="18" fill="#fff" stroke="#DFE6EE" stroke-width="2"/>
+    <g stroke="#DFE6EE" stroke-width="4" stroke-linecap="round">
+      <line x1="40" y1="55" x2="180" y2="55"/><line x1="40" y1="95" x2="180" y2="95"/>
+    </g>
+    <circle r="11" fill="#2DD4BF" stroke="#0F766E" stroke-width="2">
+      <animateMotion path="M45,55 H175" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="11" fill="#0F766E" stroke="#2DD4BF" stroke-width="2">
+      <animateMotion path="M175,95 H45" dur="3s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="110" y="165" font-size="19" font-weight="800" fill="#16273D" text-anchor="middle">۲. تنظیم سرعت و فونت</text>
+  </g>
+
+  <line x1="595" y1="150" x2="635" y2="150" stroke="#2DD4BF" stroke-width="3" marker-end="url(#ah)">
+    <animate attributeName="stroke-opacity" values="1;.35;1" dur="1.6s" begin=".3s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- step 3: perform -->
+  <g transform="translate(650,60)">
+    <rect width="220" height="180" rx="18" fill="#05070C"/>
+    <g fill="#F5F7FA" text-anchor="middle" font-size="16">
+      <g>
+        <text x="110" y="60">شمارش معکوس</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -46" dur="5s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <text x="110" y="105" fill="#2DD4BF">متن روان اسکرول می‌شود</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -46" dur="5s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <text x="110" y="150">مکث با لمس</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -46" dur="5s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <circle cx="110" cy="160" r="0" fill="#2DD4BF">
+      <animate attributeName="r" values="0;26;0" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".7;0" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="110" y="165" font-size="19" font-weight="800" fill="#5EEAD4" text-anchor="middle">۳. اجرا</text>
+  </g>
+
+  <line x1="885" y1="150" x2="925" y2="150" stroke="#2DD4BF" stroke-width="3" marker-end="url(#ah)">
+    <animate attributeName="stroke-opacity" values="1;.35;1" dur="1.6s" begin=".6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- step 4: flawless -->
+  <g transform="translate(940,60)">
+    <rect width="220" height="180" rx="18" fill="#fff" stroke="#DFE6EE" stroke-width="2"/>
+    <circle cx="110" cy="72" r="34" fill="#2DD4BF" opacity=".15">
+      <animate attributeName="opacity" values=".15;.3;.15" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M94 72 l12 12 22 -24" fill="none" stroke="#0F766E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke-dasharray" values="0 100;100 0" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+    <text x="110" y="165" font-size="19" font-weight="800" fill="#16273D" text-anchor="middle">۴. اجرای بی‌نقص</text>
+  </g>
+</svg>

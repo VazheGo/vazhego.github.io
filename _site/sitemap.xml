@@ -13,14 +13,14 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://vazhego.github.io/online-teleprompter</loc>
-    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://vazhego.github.io/online-teleprompter"/>    <xhtml:link rel="alternate" hreflang="en" href="https://vazhego.github.io/en/online-teleprompter"/>    <xhtml:link rel="alternate" hreflang="x-default" href="https://vazhego.github.io/online-teleprompter"/>
+    <loc>https://vazhego.github.io/online-prompter</loc>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://vazhego.github.io/online-prompter"/>    <xhtml:link rel="alternate" hreflang="en" href="https://vazhego.github.io/en/online-prompter"/>    <xhtml:link rel="alternate" hreflang="x-default" href="https://vazhego.github.io/online-prompter"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vazhego.github.io/en/online-teleprompter</loc>
-    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://vazhego.github.io/online-teleprompter"/>    <xhtml:link rel="alternate" hreflang="en" href="https://vazhego.github.io/en/online-teleprompter"/>    <xhtml:link rel="alternate" hreflang="x-default" href="https://vazhego.github.io/online-teleprompter"/>
+    <loc>https://vazhego.github.io/en/online-prompter</loc>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://vazhego.github.io/online-prompter"/>    <xhtml:link rel="alternate" hreflang="en" href="https://vazhego.github.io/en/online-prompter"/>    <xhtml:link rel="alternate" hreflang="x-default" href="https://vazhego.github.io/online-prompter"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

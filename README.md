@@ -1,20 +1,19 @@
 <div align="center">
 
-<img src="assets/icons/icon-192.png" width="96" height="96" alt="VazheGo logo"/>
+<img src="assets/readme/banner.svg" alt="واژه‌گو | VazheGo — از متن تا اجرا" width="100%"/>
 
 # واژه‌گو | VazheGo
 
-**اولین تله‌پرامپتر فارسیِ رایگان و آفلاین**
-*از متن، تا اجرای بی‌نقص — From script to flawless delivery*
+**اولین پرامپتر فارسیِ رایگان و آفلاین — از متن تا اجرا**
 
-[![Website](https://img.shields.io/badge/website-vazhego.github.io-2DD4BF?style=flat-square)](https://vazhego.github.io)
-[![Release](https://img.shields.io/badge/release-v1.2.0-blue?style=flat-square)](https://github.com/VazheGo/vazhego.github.io/releases)
+[![Website](https://img.shields.io/badge/🌐_website-vazhego.github.io-2DD4BF?style=flat-square)](https://vazhego.github.io)
+[![Release](https://img.shields.io/github/v/release/VazheGo/vazhego.github.io?style=flat-square&color=blue)](https://github.com/VazheGo/vazhego.github.io/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4?style=flat-square)](https://github.com/VazheGo/vazhego.github.io/pulls)
 [![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?style=flat-square)](https://vazhego.github.io)
 [![Offline](https://img.shields.io/badge/offline-100%25-22c55e?style=flat-square)](https://vazhego.github.io)
+[![Privacy](https://img.shields.io/badge/data_collected-0-critical?style=flat-square)](https://vazhego.github.io/privacy)
 
-[سایت زنده 🌐](https://vazhego.github.io) · [تله‌پرامپتر 🎬](https://vazhego.github.io/online-teleprompter) · [کاربرد 🎯](https://vazhego.github.io/use-cases) · [امکانات ✨](https://vazhego.github.io/features) · [پرسش‌ها ❓](https://vazhego.github.io/faq) · [دریافت ⬇️](https://vazhego.github.io/downloads) · [English](https://vazhego.github.io/en)
+[سایت زنده 🌐](https://vazhego.github.io) · [اجرای آنلاین 🎬](https://vazhego.github.io/online-prompter) · [کاربرد 🎯](https://vazhego.github.io/use-cases) · [امکانات ✨](https://vazhego.github.io/features) · [پرسش‌ها ❓](https://vazhego.github.io/faq) · [دریافت ⬇️](https://vazhego.github.io/downloads) · [English](https://vazhego.github.io/en)
 
 **فارسی/RTL 💚 · آفلاین کامل ⚡ · بدون حساب 🔒 · متن‌باز 🧩**
 
@@ -22,102 +21,85 @@
 
 ---
 
-## واژه‌گو چیست؟
+## 🎬 واژه‌گو چیست؟
 
-واژه‌گو (**اولین تله‌پرامپتر فارسیِ رایگان و آفلاین**) یک وب‌اپ متن‌باز است که متن شما را جلوی دوربین اجرا می‌کند: متن را می‌نویسید، نمایش را تنظیم می‌کنید و با اسکرول روان، بی‌نقص اجرا می‌کنید — بدون حافظه‌خوانی، بدون قطع‌وصلِ متن.
+واژه‌گو یک وب‌اپ متن‌باز است که **متن شما را جلوی دوربین اجرا می‌کند**: متن را می‌نویسید، نمایش را تنظیم می‌کنید و با اسکرول روان، بدون حافظه‌خوانی و بدون «اِم‌اِم‌م» اجرا می‌کنید.
 
-ساخته‌شده با ❤️ برای ایران و فارسی‌زبان‌های جهان — جایی که بقیهٔ ابزارها RTL را ناقص رندر می‌کنند یا متن شما را به ابر می‌برند، واژه‌گو فارسی‌اول، آفلاین‌پسند و حرمت‌گذار به حریم خصوصی است.
+ساخته‌شده با ❤️ برای ایران و فارسی‌زبان‌های جهان — جایی که بقیهٔ ابزارها RTL را ناقص رندر می‌کنند یا متن شما را به ابر می‌برند، واژه‌گو **فارسی‌اول، آفلاین‌پسند و حرمت‌گذار به حریم خصوصی** است. برای شروع فقط مرورگر می‌خواهد؛ نه نصب، نه حساب، نه حتی اینترنت (بعد از اولین بازدید).
 
-## ✨ امکانات کلیدی
+## 🚀 چطور کار می‌کند؟
+
+<img src="assets/readme/pipeline.svg" alt="از متن تا اجرا — چهار قدم" width="100%"/>
+
+**همین حالا امتحان کنید (بدون نصب):** [vazhego.github.io/online-prompter](https://vazhego.github.io/online-prompter) — متن را Paste کنید، «شروع اجرا» را بزنید و اجرا کنید.
+
+## ✨ امکانات
+
+<img src="assets/readme/features.svg" alt="میان‌برها، آینه، آفلاین" width="100%"/>
 
 | | |
 |---|---|
-| 🌊 **اسکرول روان** | موتور rAF + transform؛ ۱۰ سطح سرعت با تغییر حین اجرا، حالت زمان‌بندی‌شده و درگ دستی |
-| 🇮🇷 **فارسیِ درست** | RTL کامل، حفظ نیم‌فاصله (U+200C)، اعداد فارسی، نرمال‌سازی ي/ك و Bidi درستِ متن ترکیبی |
+| 🌊 **اسکرول روان** | موتور `requestAnimationFrame + transform`؛ ۱۰ سطح سرعت با تغییر حین اجرا، حالت زمان‌بندی‌شده بر اساس مدت هدف و درگ دستی |
+| 🇮🇷 **فارسیِ درست** | RTL کامل، حفظ نیم‌فاصله (U+200C)، اعداد فارسی، نرمال‌سازی ي/ك عربی و Bidi درستِ متن ترکیبی فارسی/لاتین |
+| 🎭 **کنترل کامل** | مکث با لمس، پرش پاراگراف، آینه برای شیشهٔ پرامپتر سخت‌افزاری، تمام‌صفحه و میان‌برهای کیبورد |
+| 🎥 **ضبط ویدئو** | در نسخهٔ دسکتاپ با دوربین و `MediaRecorder` ضبط کنید و خروجی WebM روی دستگاه ذخیره شود |
 | ⚡ **آفلاین واقعی** | PWA کامل با Service Worker — بعد از اولین بازدید، بدون اینترنت کار می‌کند |
-| 🎭 **کنترل کامل** | مکث با لمس، پرش پاراگراف، آینه برای شیشهٔ تله‌پرامپتر، تمام‌صفحه و میان‌برهای کیبورد |
 | 🔒 **حریم خصوصی** | بدون حساب، بدون آنالیتیکس، بدون سرور — متن فقط در مرورگر خودتان می‌ماند |
-| 🌗 **دارک مود** | روشن/تاریک با تشخیص خودکار تم سیستم‌عامل |
-| 🌍 **دوزبانه** | رابط کامل فارسی و انگلیسی با hreflang و URLهای جدا |
+| 🌗 **تم روشن/تاریک** | اجرای زنده در هر دو تم با پس‌زمینه و متنِ هم‌کنتراست؛ تشخیص خودکار تم سیستم |
 
-## 🚀 شروع سریع
+## 📦 دریافت
 
-**استفاده (بدون نصب):** مستقیم به [vazhego.github.io/online-teleprompter](https://vazhego.github.io/online-teleprompter) بروید — همین حالا کار می‌کند.
+| پلتفرم | بسته‌ها | لینک |
+|---|---|---|
+| <img src="assets/logos/win.png" width="20"/> **ویندوز** | نصب NSIS + Portable · x64 | [Releases](https://github.com/VazheGo/vazhego.github.io/releases) |
+| <img src="assets/logos/apple.png" width="20"/> **مک** | DMG · Intel و Apple Silicon | [Releases](https://github.com/VazheGo/vazhego.github.io/releases) |
+| <img src="assets/logos/linux.png" width="20"/> **لینوکس** | AppImage · deb · snap | [Releases](https://github.com/VazheGo/vazhego.github.io/releases) |
+| <img src="assets/logos/android.png" width="20"/> **اندروید** | APK رسمی (+ کافه‌بازار) | [Releases](https://github.com/VazheGo/vazhego.github.io/releases) |
+| 🌐 **وب / PWA** | بدون نصب، افزودن به صفحهٔ اصلی | [باز کردن](https://vazhego.github.io/online-prompter) |
 
-**اجرای پروژه به‌صورت محلی:**
+> اپ دسکتاپ همان موتور وب را داخل Electron اجرا می‌کند؛ بسته‌ها به‌صورت خودکار با هر انتشار نسخه ساخته می‌شوند.
+
+## 🧩 معماری و فناوری
+
+```
+├── assets/            # CSS/JS/فونت‌ها/آیکون‌ها/لوگوها
+├── apps/
+│   ├── desktop/       # اپ Electron (Win/Mac/Linux) با sync_site.py
+│   └── mobile/        # اپ Capacitor اندروید
+├── tools/
+│   ├── build_site.py  # مولد سایت دوزبانه + SEO/GEO (۲۵+ فایل)
+│   ├── test_site.py   # ۵۲ بررسی خودکار (DOM، SEO، موبایل، JSON-LD)
+│   ├── test_v13.py    # ۴۲ بررسی رگرسیون
+│   ├── make_icons.py  # تولید فاویکون و آیکون‌های PWA
+│   └── make_og.py     # تولید تصاویر og:image
+└── _site/             # خروجی استاتیک (میزبان GitHub Pages)
+```
+
+بدون فریمورک سنگین — زیر ۱۰۰ کیلوبایت جاوااسکریپت، بارگذاری آنی و امتیاز کامل Lighthouse SEO.
+
+## 🛡 حریم خصوصی در یک نگاه
+
+- متن‌ها **هرگز** به هیچ سروری ارسال نمی‌شوند — فقط `localStorage` مرورگر خودتان
+- بدون آنالیتیکس، بدون ردیاب، بدون کوکی تبلیغاتی، بدون حساب کاربری
+- کد کامل متن‌باز (MIT) — خودتان می‌توانید ببینید چه اتفاقی می‌افتد
+
+## 🗺 نقشهٔ راه
+
+- [ ] حساب اختیاری و همگام‌سازی بین دستگاه‌ها
+- [ ] کنترل از راه دور با دستگاه دوم (QR)
+- [ ] دنبال‌کردن گفتار (Voice-Following)
+- [ ] زیرنویس خودکار فارسی
+
+## 🤝 مشارکت
+
+پروژه را Fork کنید، تغییرتان را اعمال کنید و Pull Request بزنید. برای باگ و ایده، از [Issues](https://github.com/VazheGo/vazhego.github.io/issues) استفاده کنید.
 
 ```bash
 git clone https://github.com/VazheGo/vazhego.github.io.git
 cd vazhego.github.io
-python3 tools/build_site.py          # بیلد کامل به _site/
-python3 -m http.server 8000 -d _site # پیش‌نمایش: http://localhost:8000
+python3 tools/build_site.py     # ساخت سایت در _site/
+python3 tools/test_site.py      # اجرای تست‌ها (Playwright لازم است)
 ```
-
-**نصب به‌عنوان اپ:** واژه‌گو PWA است — روی اندروید/کروم «Add to Home Screen»، روی iOS سافری Share → Add to Home Screen.
-
-## 📁 ساختار پروژه
-
-```
-├── _site/               # خروجی بیلد (مستقیم روی GitHub Pages سرو می‌شود)
-├── assets/
-│   ├── css/main.css     # استایل کامل (روشن/تاریک، ریسپانسیو)
-│   ├── js/prompter.js   # موتور اجرا: rAF، مکث، آینه، کیبورد
-│   ├── js/site.js       # تم، منو، زبان
-│   ├── js/sw.js         # Service Worker (precache + آفلاین)
-│   └── icons/           # لوگو و آیکون‌های PWA/OG (تولید tools/gen_brand.py)
-├── apps/
-│   ├── desktop/         # اپ دسکتاپ Electron — Win/Mac/Linux + electron-builder
-│   │   ├── main.js      # پنجره + منوی فارسی + بارگذاری محتوای آفلاین
-│   │   └── package.json # nsis/portable · dmg x64+arm64 · AppImage/deb/rpm/snap
-│   ├── store-listing/   # متن‌های لیستینگ: Google Play / Cafe Bazaar / App Store
-│   ├── store-assets/    # اسکرین‌شات‌ها + feature graphic
-│   └── SUBMISSION-GUIDE.md
-├── .github/workflows/   # بیلدهای استاندارد GitHub
-│   ├── desktop-release.yml  # ۳ سیستم‌عامل: exe/dmg/AppImage → Release
-│   ├── mobile-android.yml   # بیلد APK اندروید (Capacitor)
-│   └── site-deploy.yml      # دیپلوی سایت به Pages
-├── tools/
-│   ├── build_site.py    # تولیدکنندهٔ سایت استاتیک دوزبانه + سئو
-│   ├── gen_brand.py     # تولید لوگو/آیکون‌ها/og-image
-│   ├── test_site.py     # ۵۲ چک عملکردی
-│   ├── test_v12.py      # ۲۰ چک ویژگی‌های v1.2
-│   ├── test_pwa.py     # ۸ چک SW/آفلاین
-│   ├── test_responsive.py # ۱۲ صفحه × ۶ سایز
-│   └── test_live.py     # ۱۱ چک روی دامنهٔ زنده
-├── deploy.sh            # انتشار یک‌فرمانی (repo + Pages + Release)
-├── CHANGELOG.md         # تاریخچهٔ نسخه‌ها
-└── README.md            # همین فایل
-```
-
-## 🧪 تست‌ها (۱۰۰+ چک خودکار — همهٔ سبز)
-
-| مجموعه | چک‌ها | پوشش |
-|---|---|---|
-| `test_site.py` | 52 | رندر fa/en، دارک مود، موتور اسکرول، سئو/متادیتا |
-| `test_v12.py` | 20 | هیرو جدید، شعار، فوتر، اینفوگرافیک، JSON-LD |
-| `test_pwa.py` | 8 | Service Worker، آفلاین، manifest |
-| `test_responsive.py` | 12×6 | همهٔ صفحات در ۳۲۰→۱۲۸۰ پیکسل |
-| `test_live.py` | 11 | تأیید روی دامنهٔ پروڈاکشن |
-
-```bash
-python3 tools/test_site.py && python3 tools/test_v12.py && python3 tools/test_pwa.py && python3 tools/test_responsive.py
-```
-
-## 🤝 مشارکت
-
-مشارکت‌ها با آغوش باز پذیرفته می‌شوند! از [Issues](https://github.com/VazheGo/vazhego.github.io/issues) برای گزارش باگ و پیشنهاد قابلیت، و Pull Request برای کد استفاده کنید. برای شروع، نقشهٔ راه را در [features](https://vazhego.github.io/features) ببینید.
-
-## 🗺 نقشهٔ راه
-
-- [x] تله‌پرامپتر وب دوزبانه + دارک مود
-- [x] PWA نصب‌شدنی + آفلاین کامل
-- [x] ریسپانسیو کامل موبایل/تبلت
-- [x] بسته‌بندی اپ اندروید/iOS + مواد سه فروشگاه
-- [x] اپ دسکتاپ Electron (Win/Mac/Linux) + workflowهای بیلد استاندارد GitHub
-- [ ] حساب اختیاری + همگام‌سازی
-- [ ] کنترل از راه دور با دستگاه دوم (QR)
-- [ ] دنبال‌کردن گفتار فارسی (Voice-Following)
-- [ ] زیرنویس خودکار فارسی
 
 ## 📄 مجوز
 
@@ -131,6 +113,6 @@ python3 tools/test_site.py && python3 tools/test_v12.py && python3 tools/test_pw
 
 **ساخته شده با ❤️ برای ایران توسط [امیر متفکر](https://amirmotefaker.ir)**
 
-«از متن، تا اجرای بی‌نقص»
+«از متن تا اجرا»
 
 </div>
