@@ -68,6 +68,7 @@ header.site{position:sticky;top:0;z-index:120;background:color-mix(in srgb,var(-
 .logo .mark{width:34px;height:34px;flex:none}
 .logo small{display:block;font-size:10px;font-weight:500;color:var(--tx2);line-height:1;letter-spacing:.4px}
 nav.main{display:flex;gap:4px;margin-inline-start:0}
+.lang-sw{margin-inline-start:auto}
 nav.main a{padding:8px 14px;font-size:14px;color:var(--tx2);border-radius:9px;font-weight:600;text-decoration:none}
 nav.main a:hover{color:var(--tx);background:rgba(20,184,166,.1)}
 nav.main a[aria-current="page"]{color:var(--tx);background:rgba(20,184,166,.14);font-weight:700}
@@ -657,6 +658,7 @@ html[data-theme="dark"] .dl-ic.win,html[data-theme="dark"] .dl-ic.mac,
 html[data-theme="dark"] .dl-ic.linux,html[data-theme="dark"] .dl-ic.android{border-color:rgba(255,255,255,.14)}
 
 /* v1.4.1: footer CTA */
+.f-grid a.f-cta{display:inline-flex;width:fit-content;max-width:100%}
 .f-cta{font-weight:800;font-size:15px;padding:13px 26px;border-radius:13px;letter-spacing:.2px;
   box-shadow:0 10px 26px rgba(20,184,166,.35);transition:transform .16s ease,box-shadow .16s ease,filter .16s ease}
 .f-cta:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(20,184,166,.45);filter:brightness(1.05)}
