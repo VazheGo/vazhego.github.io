@@ -1,0 +1,53 @@
+{
+ "name": "واژه‌گو | VazheGo",
+ "short_name": "واژه‌گو",
+ "description": "واژه‌گو فارسی رایگان، Free Persian VazheGo",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
+ "dir": "rtl",
+ "lang": "fa",
+ "background_color": "#F6F8FA",
+ "theme_color": "#0E1F33",
+ "icons": [
+  {
+   "src": "/assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/assets/icons/maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/assets/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "واژه‌گو",
+   "short_name": "Prompter",
+   "url": "/online-prompter"
+  },
+  {
+   "name": "Prompter (EN)",
+   "url": "/en/online-prompter"
+  }
+ ]
+}
